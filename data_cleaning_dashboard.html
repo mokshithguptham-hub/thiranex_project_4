@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Audit — Data Cleaning Report</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F6F4EF; --ink:#20242E; --ink-soft:#5E6472; --line:#DEDAD0; --card:#FFFFFF;
+    --bad:#B4544A; --good:#2F6F5E; --accent:#C98A2C;
+    --bad-soft:#F5E3E0; --good-soft:#E3EEE9;
+    --shadow:0 1px 2px rgba(32,36,46,0.06), 0 6px 18px rgba(32,36,46,0.06);
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; -webkit-font-smoothing:antialiased; }
+  .app{ max-width:1360px; margin:0 auto; padding:32px 24px 56px; }
+
+  .hero{ display:flex; justify-content:space-between; align-items:flex-end; gap:20px; flex-wrap:wrap; margin-bottom:22px; border-bottom:2px solid var(--ink); padding-bottom:18px; }
+  .hero-title{ font-family:'Fraunces',serif; font-weight:600; font-size:34px; letter-spacing:-0.01em; }
+  .hero-title em{ font-style:italic; color:var(--accent); }
+  .hero-sub{ font-size:13.5px; color:var(--ink-soft); margin-top:6px; max-width:560px; line-height:1.5; }
+
+  .kpi-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:20px; }
+  @media (max-width:920px){ .kpi-grid{ grid-template-columns:repeat(2,1fr); } }
+  .kpi-card{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:15px 16px; box-shadow:var(--shadow); position:relative; overflow:hidden; }
+  .kpi-card::before{ content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--accent-c,var(--accent)); }
+  .kpi-label{ font-size:10.5px; text-transform:uppercase; letter-spacing:0.05em; color:var(--ink-soft); font-weight:600; margin-bottom:7px; }
+  .kpi-value{ font-family:'JetBrains Mono',monospace; font-weight:700; font-size:24px; }
+  .kpi-sub{ font-size:11px; color:var(--ink-soft); margin-top:5px; }
+  .kpi-sub.good{ color:var(--good); }
+
+  .panel{ background:var(--card); border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow); margin-bottom:20px; }
+  .panel-head{ padding:16px 18px 10px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); flex-wrap:wrap; gap:8px; }
+  .panel-title{ font-family:'Fraunces',serif; font-weight:600; font-size:15px; }
+  .panel-note{ font-size:11px; color:var(--ink-soft); font-family:'JetBrains Mono',monospace; }
+  .panel-body{ padding:16px 18px 20px; }
+
+  .split{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  @media (max-width:960px){ .split{ grid-template-columns:1fr; } }
+  .chart-box{ height:270px; position:relative; }
+
+  .timeline{ list-style:none; margin:0; padding:0; }
+  .timeline li{ display:grid; grid-template-columns:22px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+  .timeline li:last-child{ border-bottom:none; }
+  .tdot{ width:10px; height:10px; border-radius:50%; background:var(--good); margin-top:4px; }
+  .tstep{ font-family:'JetBrains Mono',monospace; font-weight:700; font-size:11.5px; color:var(--accent); text-transform:uppercase; letter-spacing:0.03em; }
+  .tdetail{ font-size:12.5px; color:var(--ink); line-height:1.5; margin-top:2px; }
+
+  table{ width:100%; border-collapse:collapse; font-size:11.5px; }
+  thead th{ text-align:left; padding:7px 9px; font-family:'Fraunces',serif; font-weight:600; font-size:10.5px; border-bottom:2px solid var(--ink); white-space:nowrap; }
+  tbody td{ padding:6px 9px; border-bottom:1px solid var(--line); font-family:'JetBrains Mono',monospace; white-space:nowrap; }
+  .table-scroll{ overflow-x:auto; }
+  .compare-label{ font-family:'Fraunces',serif; font-weight:600; font-size:13px; margin-bottom:8px; }
+  .compare-label.bad{ color:var(--bad); }
+  .compare-label.good{ color:var(--good); }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <div class="hero">
+    <div>
+      <div class="hero-title">Audit <em>data cleaning report</em></div>
+      <div class="hero-sub">Every fix the pipeline made to the raw export, with before/after counts, so nothing happens to your data silently.</div>
+    </div>
+  </div>
+
+  <div class="kpi-grid" id="kpiGrid"></div>
+
+  <div class="split">
+    <div class="panel">
+      <div class="panel-head"><span class="panel-title">Missing Values by Column</span><span class="panel-note">before → after</span></div>
+      <div class="panel-body"><div class="chart-box"><canvas id="missingChart"></canvas></div></div>
+    </div>
+    <div class="panel">
+      <div class="panel-head"><span class="panel-title">Amount Distribution</span><span class="panel-note">raw parsing vs cleaned</span></div>
+      <div class="panel-body"><div class="chart-box"><canvas id="distChart"></canvas></div></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head"><span class="panel-title">Cleaning Steps (audit trail)</span></div>
+    <div class="panel-body"><ul class="timeline" id="timeline"></ul></div>
+  </div>
+
+  <div class="split">
+    <div class="panel">
+      <div class="panel-head"><span class="panel-title">Sample — Raw</span></div>
+      <div class="panel-body"><div class="table-scroll"><table id="rawTable"></table></div></div>
+    </div>
+    <div class="panel">
+      <div class="panel-head"><span class="panel-title">Sample — Cleaned</span></div>
+      <div class="panel-body"><div class="table-scroll"><table id="cleanTable"></table></div></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const DATA = {"rows_before": 535, "rows_after": 520, "duplicates_removed": 15, "missing_before_total": 130, "missing_after_total": 0, "missing_by_column": {"customer_name": 23, "order_date": 0, "state": 20, "amount": 20, "qty": 37, "email": 30}, "outliers_flagged": 17, "audit_log": [{"step": "standardize_column_names", "detail": "Renamed 4 columns -> ['customer_name', 'order_date', 'state', 'amount', 'qty', 'email']"}, {"step": "trim_and_case_text", "detail": "Trimmed whitespace / standardized casing on ['customer_name']; 392 cell(s) changed"}, {"step": "parse_currency", "detail": "Column 'amount': parsed 515/535 values to numeric (stripped $ , symbols)"}, {"step": "parse_dates", "detail": "Column 'order_date': parsed mixed date formats -> ISO; 0 unparseable value(s) set to NaT"}, {"step": "standardize_categories", "detail": "Column 'state': consolidated 18 raw label(s) into canonical categories (10 remapped)"}, {"step": "remove_duplicates", "detail": "Removed 15 duplicate row(s) (subset=all columns)"}, {"step": "handle_missing", "detail": "Imputed missing values: {'customer_name': {'filled': 20, 'strategy': 'mode', 'fill_value': 'Ivan M\u00fcller'}, 'state': {'filled': 20, 'strategy': 'unknown', 'fill_value': 'Unknown'}, 'amount': {'filled': 20, 'strategy': 'median', 'fill_value': '167.615'}, 'qty': {'filled': 33, 'strategy': 'median', 'fill_value': '2.0'}, 'email': {'filled': 29, 'strategy': 'mode', 'fill_value': 'aisha105@example.com'}}"}, {"step": "flag_outliers", "detail": "Column 'amount': flagged 17 outlier(s) outside [-57.81, 404.40] (IQR method) \u2014 kept, not deleted"}], "columns_before": [" Customer Name", "order_date", "STATE", "AMOUNT ($)", "Qty", "email"], "columns_after": ["customer_name", "order_date", "state", "amount", "qty", "email", "amount_outlier"], "sample_raw": [{"customer_name": "Sofia Smith", "order_date": "19-Apr-2024", "state": "NY", "amount": "228.61", "qty": "4.0", "email": "sofia0@example.com"}, {"customer_name": "Grace Garcia", "order_date": "2024-02-05", "state": "CA", "amount": "$163.53", "qty": "3.0", "email": "grace1@example.com"}, {"customer_name": "olivia garcia", "order_date": "2024-08-15", "state": "Texas", "amount": "$144.69", "qty": "1.0", "email": "olivia2@example.com"}, {"customer_name": "OLIVIA CHEN", "order_date": "06/04/2024", "state": "CA", "amount": "176.01", "qty": "1.0", "email": "olivia3@example.com"}, {"customer_name": "liam smith", "order_date": "2024-04-26", "state": "ILLINOIS", "amount": "$207.24", "qty": "3.0", "email": "liam4@example.com"}, {"customer_name": "JOHN ROSSI", "order_date": "05/24/2024", "state": "ILLINOIS", "amount": "$124.46", "qty": "2.0", "email": "john5@example.com"}, {"customer_name": "wei garcia", "order_date": "03/20/2024", "state": "California", "amount": "84.23", "qty": "4.0", "email": "wei6@example.com"}, {"customer_name": "Ivan M\u00fcller", "order_date": "03-25-24", "state": "TX", "amount": "69.61", "qty": "1.0", "email": "ivan7@example.com"}], "sample_clean": [{"customer_name": "Sofia Smith", "order_date": "2024-04-19", "state": "NY", "amount": "228.61", "qty": "4.0", "email": "sofia0@example.com", "amount_outlier": "False"}, {"customer_name": "Grace Garcia", "order_date": "2024-02-05", "state": "CA", "amount": "163.53", "qty": "3.0", "email": "grace1@example.com", "amount_outlier": "False"}, {"customer_name": "Olivia Garcia", "order_date": "2024-08-15", "state": "Texas", "amount": "144.69", "qty": "1.0", "email": "olivia2@example.com", "amount_outlier": "False"}, {"customer_name": "Olivia Chen", "order_date": "2024-06-04", "state": "CA", "amount": "176.01", "qty": "1.0", "email": "olivia3@example.com", "amount_outlier": "False"}, {"customer_name": "Liam Smith", "order_date": "2024-04-26", "state": "Illinois", "amount": "207.24", "qty": "3.0", "email": "liam4@example.com", "amount_outlier": "False"}, {"customer_name": "John Rossi", "order_date": "2024-05-24", "state": "Illinois", "amount": "124.46", "qty": "2.0", "email": "john5@example.com", "amount_outlier": "False"}, {"customer_name": "Wei Garcia", "order_date": "2024-03-20", "state": "California", "amount": "84.23", "qty": "4.0", "email": "wei6@example.com", "amount_outlier": "False"}, {"customer_name": "Ivan M\u00fcller", "order_date": "2024-03-25", "state": "Texas", "amount": "69.61", "qty": "1.0", "email": "ivan7@example.com", "amount_outlier": "False"}], "amount_before": [228.61, 163.53, 144.69, 176.01, 207.24, 124.46, 84.23, 69.61, 196.88, 126.64, 35.83, 296.66, 119.48, 296.83, 97.07, 275.61, 113.58, 112.45, 90.61, 145.34, 197.04, 107.5, 185.04, 372.01, 331.59, 2136.15, 150.78, 101.9, 221.96, 68.48, 86.09, 141.99, 147.78, 213.74, 108.54, 186.72, 169.48, 233.48, 108.61, 223.89, 256.42, 2652.9, 280.95, 183.88, 295.28, 40.07, 264.12, 239.04, 261.64, 249.59, 187.37, 127.39, 149.17, 256.34, 240.32, 182.52, 131.81, 139.78, 177.36, 245.49, 125.48, 102.86, 126.1, 288.81, 282.81, 200.42, 208.32, 219.14, 79.02, 216.7, 298.43, 121.26, 313.6, 155.68, 151.87, 177.8, 94.2, 232.07, 148.7, 155.9, 146.29, 233.12, 150.97, 279.41, 155.86, 160.62, 81.52, 186.51, 289.31, 204.22, 195.7, 245.7, 116.35, 221.72, 167.28, 65.2, 110.47, 190.32, 129.5, 87.34, 241.27, 115.6, 161.62, 161.41, 201.7, 235.87, 64.57, 177.86, 114.58, 178.33, 234.59, 212.32, 150.71, 130.71, 90.94, 136.42, 92.55, 418.87, 60.58, 69.71, 60.22, 124.12, 270.85, 88.15, 170.37, 174.35, 137.79, 3450.45, 358.34, 119.7, 320.44, 239.59, 151.14, 115.77, 118.36, 222.44, 148.23, 204.23, 138.88, 304.68, 215.85, 176.44, 184.94, 59.33, 287.24, 104.6, 129.4, 122.91, 93.18, 131.59, 81.22, 178.77, 27.21, 106.98, 176.72, 252.43, 103.66, 242.58, 158.01, 137.55, 322.09, 71.48, 95.13, 197.6, 62.56, 94.72, 164.96, 117.33, 226.94, 226.0, 103.62, 273.93, 272.26, 83.23, 250.24, 89.54, 211.46, 102.34, 115.27, 298.46, 140.4, 106.77, 264.1, 176.41, 57.55, 167.26, 117.53, 257.56, 347.95, 59.74, 185.22, 141.1, 119.83, 183.49, 481.07, 241.9, 298.88, 77.04, 80.19, 199.47, 235.06, 170.58, 157.15, 233.77, 61.61, 73.75, 165.46, 236.94, 198.73, 295.6, 302.57, 216.37, 145.72, 136.11, 163.1, 361.46, 340.98, 181.65, 198.1, 196.0, 266.62, 151.11, 183.95, 55.23, 208.58, 346.72, 177.62, 56.19, 208.18, 123.18, 96.43, 315.88, 380.18, 54.84, 171.11, 494.22, 149.73, 100.27, 91.69, 180.16, 325.83, 48.89, 217.27, 221.21, 113.27, 214.66, 163.74, 75.98, 235.47, 335.05, 266.3, 160.78, 193.65, 83.8, 170.66, 344.48, 276.8, 153.96, 79.44, 354.27, 53.8, 238.54, 30.63, 159.31, 239.15, 152.13, 2420.4, 196.54, 174.26, 234.89, 131.7, 224.33, 182.39, 384.78, 61.93, 308.11, 301.25, 4300.8, 221.4, 267.38, 68.18, 123.96, 194.11, 2244.15, 209.62, 94.62, 139.83, 238.91, 545.84, 214.47, 236.88, 126.75, 129.88, 188.77, 190.0, 148.64, 189.17, 58.69, 43.17, 105.14, 123.58, 320.08, 229.71, 54.95, 187.04, 313.57, 47.28, 137.3, 92.59, 21.89, 162.08, 259.34, 154.57, 203.64, 141.04, 115.86, 139.53, 56.2, 86.51, 99.17, 73.7, 59.37, 172.32, 177.58, 126.4, 265.11, 2553.9, 69.76, 95.43, 38.27, 133.71, 76.51, 418.9, 283.98, 179.26, 184.98, 147.55, 66.0, 309.28, 159.58, 230.74, 89.21, 81.03, 94.22, 42.07, 57.74, 225.54, 241.9, 278.66, 92.67, 134.48, 191.46, 278.72, 151.74, 143.02, 185.73, 109.38, 260.01, 235.78, 214.81, 319.27, 221.6, 216.96, 113.11, 111.5, 289.61, 203.01, 178.3, 274.01, 509.26, 56.67, 82.84, 163.47, 170.13, 51.57, 143.11, 306.38, 25.32, 37.22, 52.0, 136.86, 264.74, 198.4, 257.46, 128.66, 210.44, 97.83, 158.07, 111.52, 175.91, 154.66, 112.52, 157.69, 94.01, 122.79, 265.19, 322.35, 148.26, 131.9, 238.6, 99.51, 87.89, 284.43, 120.25, 3634.35, 138.06, 267.79, 188.91, 90.57, 107.74, 187.41, 66.15, 140.39, 181.01, 135.29, 239.65, 165.35, 289.49, 179.86, 47.55, 189.25, 252.65, 75.56, 230.57, 194.27, 373.27, 211.53, 179.16, 148.87, 140.02, 96.62, 142.86, 117.05, 76.87, 175.17, 162.38, 75.98, 387.08, 240.07, 215.62, 236.41, 160.1, 60.51, 246.87, 118.65, 147.17, 167.95, 143.78, 172.23, 214.82, 152.19, 224.39, 183.14, 95.92, 369.04, 163.68, 466.68, 429.6, 105.99, 2602.35, 212.26, 197.81, 106.04, 71.51, 236.46, 148.82, 73.01, 148.82, 139.46, 202.62, 302.04, 212.7, 96.57, 154.11, 287.62, 124.36, 390.41, 122.49, 230.57, 362.87, 91.08, 99.39, 87.94, 209.03, 288.32, 355.1, 244.88, 49.29, 171.01, 156.7, 85.53, 226.9, 59.07, 148.89, 107.01, 85.29, 251.13, 77.81, 181.82, 196.25, 152.13, 239.15, 86.51, 106.04, 226.94, 126.1, 346.72, 59.33, 109.38, 354.27, 194.11, 235.78, 278.72, 239.04, 156.7], "amount_after": [228.61, 163.53, 144.69, 176.01, 207.24, 124.46, 84.23, 69.61, 196.88, 126.64, 35.83, 296.66, 119.48, 296.83, 97.07, 275.61, 113.58, 112.45, 90.61, 145.34, 197.04, 107.5, 185.04, 372.01, 331.59, 2136.15, 150.78, 101.9, 221.96, 68.48, 86.09, 141.99, 147.78, 213.74, 108.54, 186.72, 169.48, 233.48, 108.61, 223.89, 256.42, 2652.9, 280.95, 183.88, 295.28, 40.07, 264.12, 239.04, 261.64, 249.59, 187.37, 127.39, 149.17, 256.34, 240.32, 182.52, 131.81, 139.78, 177.36, 245.49, 125.48, 102.86, 126.1, 288.81, 282.81, 200.42, 208.32, 219.14, 79.02, 216.7, 298.43, 167.62, 121.26, 313.6, 167.62, 155.68, 151.87, 177.8, 94.2, 232.07, 148.7, 155.9, 146.29, 233.12, 150.97, 279.41, 167.62, 155.86, 160.62, 81.52, 186.51, 289.31, 204.22, 195.7, 245.7, 116.35, 221.72, 167.28, 65.2, 110.47, 167.62, 190.32, 129.5, 87.34, 241.27, 115.6, 161.62, 161.41, 201.7, 235.87, 64.57, 177.86, 114.58, 178.33, 234.59, 212.32, 150.71, 130.71, 90.94, 136.42, 92.55, 418.87, 60.58, 69.71, 60.22, 124.12, 270.85, 88.15, 170.37, 174.35, 137.79, 3450.45, 358.34, 119.7, 320.44, 239.59, 151.14, 115.77, 118.36, 222.44, 148.23, 204.23, 138.88, 304.68, 215.85, 176.44, 184.94, 59.33, 287.24, 104.6, 129.4, 122.91, 93.18, 131.59, 81.22, 178.77, 27.21, 106.98, 176.72, 252.43, 103.66, 242.58, 158.01, 137.55, 322.09, 167.62, 71.48, 95.13, 197.6, 62.56, 94.72, 164.96, 117.33, 226.94, 226.0, 103.62, 273.93, 272.26, 83.23, 250.24, 89.54, 211.46, 102.34, 115.27, 298.46, 140.4, 106.77, 264.1, 176.41, 57.55, 167.26, 117.53, 257.56, 347.95, 59.74, 185.22, 141.1, 119.83, 183.49, 167.62, 481.07, 241.9, 298.88, 77.04, 80.19, 199.47, 235.06, 170.58, 157.15, 233.77, 61.61, 73.75, 165.46, 236.94, 198.73, 295.6, 302.57, 216.37, 145.72, 136.11, 163.1, 361.46, 340.98, 181.65, 198.1, 196.0, 167.62, 266.62, 151.11, 183.95, 55.23, 208.58, 346.72, 177.62, 56.19, 208.18, 123.18, 96.43, 315.88, 380.18, 54.84, 171.11, 494.22, 149.73, 100.27, 91.69, 180.16, 325.83, 48.89, 217.27, 221.21, 113.27, 214.66, 163.74, 75.98, 235.47, 335.05, 266.3, 160.78, 193.65, 83.8, 170.66, 167.62, 344.48, 276.8, 153.96, 79.44, 354.27, 53.8, 238.54, 30.63, 159.31, 239.15, 152.13, 2420.4, 196.54, 174.26, 234.89, 131.7, 224.33, 182.39, 384.78, 61.93, 308.11, 301.25, 167.62, 4300.8, 221.4, 267.38, 68.18, 123.96, 194.11, 2244.15, 209.62, 94.62, 139.83, 238.91, 545.84, 214.47, 236.88, 126.75, 129.88, 188.77, 190.0, 148.64, 189.17, 58.69, 43.17, 105.14, 123.58, 320.08, 229.71, 54.95, 187.04, 313.57, 47.28, 137.3, 92.59, 21.89, 162.08, 259.34, 154.57, 167.62, 203.64, 141.04, 115.86, 139.53, 167.62, 56.2, 86.51, 99.17, 73.7, 167.62, 59.37, 172.32, 167.62, 177.58, 126.4, 265.11, 2553.9, 69.76, 95.43, 38.27, 133.71, 76.51, 167.62, 418.9, 283.98, 179.26, 184.98, 147.55, 66.0, 309.28, 159.58, 230.74, 89.21, 81.03, 94.22, 42.07, 57.74, 225.54, 241.9, 278.66, 92.67, 134.48, 191.46, 278.72, 151.74, 143.02, 185.73, 109.38, 260.01, 235.78, 214.81, 319.27, 167.62, 221.6, 216.96, 113.11, 111.5, 289.61, 203.01, 178.3, 274.01, 509.26, 56.67, 82.84, 163.47, 170.13, 51.57, 143.11, 306.38, 25.32, 37.22, 52.0, 136.86, 264.74, 198.4, 257.46, 128.66, 210.44, 97.83, 158.07, 111.52, 175.91, 154.66, 112.52, 157.69, 94.01, 122.79, 265.19, 322.35, 148.26, 131.9, 238.6, 99.51, 87.89, 284.43, 120.25, 3634.35, 138.06, 267.79, 188.91, 90.57, 107.74, 187.41, 66.15, 140.39, 181.01, 135.29, 239.65, 165.35, 289.49, 179.86, 47.55, 189.25, 252.65, 75.56, 230.57, 194.27, 373.27, 211.53, 179.16, 148.87, 140.02, 96.62, 142.86, 117.05, 76.87, 175.17, 162.38, 75.98, 387.08, 240.07, 215.62, 236.41, 160.1, 60.51, 167.62, 246.87, 118.65, 147.17, 167.95, 143.78, 172.23, 167.62, 214.82, 152.19, 224.39, 183.14, 95.92, 369.04, 163.68, 466.68, 167.62, 429.6, 105.99, 2602.35, 212.26, 197.81, 106.04, 71.51, 236.46, 148.82, 167.62, 73.01, 148.82, 139.46, 202.62, 302.04, 167.62, 212.7, 96.57, 154.11, 287.62, 124.36, 390.41, 122.49, 230.57, 362.87, 91.08, 99.39, 87.94, 209.03, 288.32, 355.1, 244.88, 49.29, 171.01, 156.7, 85.53, 226.9, 59.07, 148.89, 107.01, 85.29, 251.13, 77.81, 181.82, 196.25]};
+
+(function(){
+  const kpis = [
+    { label:'Rows', value: `${DATA.rows_before} → ${DATA.rows_after}`, accent:'var(--good)', sub: `${DATA.duplicates_removed} duplicates removed` },
+    { label:'Missing Values', value: `${DATA.missing_before_total} → ${DATA.missing_after_total}`, accent:'var(--good)', sub: '100% imputed, logged per column' },
+    { label:'Outliers Flagged', value: DATA.outliers_flagged, accent:'var(--accent)', sub: 'kept + flagged, not deleted' },
+    { label:'Columns Standardized', value: DATA.columns_before.length, accent:'var(--bad)', sub: 'names, types, casing normalized' },
+  ];
+  document.getElementById('kpiGrid').innerHTML = kpis.map(k=>`
+    <div class="kpi-card" style="--accent-c:${k.accent}">
+      <div class="kpi-label">${k.label}</div>
+      <div class="kpi-value">${k.value}</div>
+      <div class="kpi-sub good">${k.sub}</div>
+    </div>`).join('');
+
+  // Missing values chart
+  const cols = Object.keys(DATA.missing_by_column);
+  new Chart(document.getElementById('missingChart').getContext('2d'), {
+    type:'bar',
+    data:{ labels: cols, datasets:[
+      { label:'Before', data: cols.map(c=>DATA.missing_by_column[c]), backgroundColor:'#B4544A', borderRadius:4 },
+      { label:'After', data: cols.map(()=>0), backgroundColor:'#2F6F5E', borderRadius:4 },
+    ]},
+    options:{ responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{ position:'bottom', labels:{boxWidth:10,font:{size:10.5}} } },
+      scales:{ x:{ ticks:{font:{size:9.5}} }, y:{ title:{display:true,text:'Missing count'} } } }
+  });
+
+  // Distribution comparison (histogram via binning)
+  function histogram(arr, bins){
+    const min = Math.min(...arr), max = Math.max(...arr);
+    const w = (max-min)/bins || 1;
+    const counts = new Array(bins).fill(0);
+    arr.forEach(v=>{ let idx = Math.floor((v-min)/w); if(idx>=bins) idx=bins-1; if(idx<0) idx=0; counts[idx]++; });
+    const labels = counts.map((_,i)=> Math.round(min+i*w));
+    return {labels, counts};
+  }
+  const hb = histogram(DATA.amount_before, 16);
+  const ha = histogram(DATA.amount_after, 16);
+  new Chart(document.getElementById('distChart').getContext('2d'), {
+    type:'bar',
+    data:{ labels: ha.labels, datasets:[
+      { label:'Raw (parsed numeric only)', data: hb.counts, backgroundColor:'rgba(180,84,74,0.55)', borderRadius:3 },
+      { label:'Cleaned (imputed + typed)', data: ha.counts, backgroundColor:'rgba(47,111,94,0.65)', borderRadius:3 },
+    ]},
+    options:{ responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{ position:'bottom', labels:{boxWidth:10,font:{size:10}} } },
+      scales:{ x:{ title:{display:true,text:'Amount ($)'}, ticks:{font:{size:9}} }, y:{ title:{display:true,text:'Count'} } } }
+  });
+
+  // Timeline
+  document.getElementById('timeline').innerHTML = DATA.audit_log.map(step=>`
+    <li><div class="tdot"></div><div><div class="tstep">${step.step.replace(/_/g,' ')}</div><div class="tdetail">${step.detail}</div></div></li>
+  `).join('');
+
+  // Sample tables
+  function renderTable(elId, rows){
+    if(!rows.length) return;
+    const cols = Object.keys(rows[0]);
+    const el = document.getElementById(elId);
+    el.innerHTML = `<thead><tr>${cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead>
+      <tbody>${rows.map(r=>`<tr>${cols.map(c=>`<td>${r[c]??''}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  }
+  renderTable('rawTable', DATA.sample_raw);
+  renderTable('cleanTable', DATA.sample_clean);
+})();
+</script>
+</body>
+</html>

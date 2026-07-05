@@ -1,0 +1,521 @@
+customer_name,order_date,state,amount,qty,email,amount_outlier
+Sofia Smith,2024-04-19,NY,228.61,4.0,sofia0@example.com,False
+Grace Garcia,2024-02-05,CA,163.53,3.0,grace1@example.com,False
+Olivia Garcia,2024-08-15,Texas,144.69,1.0,olivia2@example.com,False
+Olivia Chen,2024-06-04,CA,176.01,1.0,olivia3@example.com,False
+Liam Smith,2024-04-26,Illinois,207.24,3.0,liam4@example.com,False
+John Rossi,2024-05-24,Illinois,124.46,2.0,john5@example.com,False
+Wei Garcia,2024-03-20,California,84.23,4.0,wei6@example.com,False
+Ivan Müller,2024-03-25,Texas,69.61,1.0,ivan7@example.com,False
+Emma Dubois,2024-10-21,Texas,196.88,3.0,emma8@example.com,False
+Carlos Garcia,2024-09-21,NY,126.64,5.0,carlos9@example.com,False
+Grace Silva,2024-09-10,Illinois,35.83,1.0,grace10@example.com,False
+Liam Garcia,2024-06-11,NY,296.66,3.0,liam11@example.com,False
+Aisha Kim,2024-02-07,Illinois,119.48,3.0,aisha12@example.com,False
+Grace Chen,2024-06-22,Texas,296.83,1.0,grace13@example.com,False
+Wei Smith,2024-09-20,Illinois,97.07,2.0,wei14@example.com,False
+John Dubois,2024-05-30,Illinois,275.61,3.0,john15@example.com,False
+Grace Kim,2024-08-15,Illinois,113.58,2.0,grace16@example.com,False
+Sofia Novak,2024-07-10,Illinois,112.45,2.0,sofia17@example.com,False
+Grace Müller,2024-07-15,Illinois,90.61,1.0,grace18@example.com,False
+Olivia Dubois,2024-03-14,NY,145.34,2.0,olivia19@example.com,False
+John Silva,2024-08-26,New York,197.04,1.0,john20@example.com,False
+John Silva,2024-10-07,Unknown,107.5,2.0,john21@example.com,False
+Emma Müller,2024-07-21,California,185.04,2.0,emma22@example.com,False
+Olivia Chen,2024-04-30,IL,372.01,4.0,olivia23@example.com,False
+Aisha Garcia,2024-09-04,California,331.59,1.0,aisha24@example.com,False
+John Khan,2024-09-19,Illinois,2136.15,2.0,john25@example.com,True
+Liam Dubois,2024-03-07,New York,150.78,3.0,liam26@example.com,False
+Maria Rossi,2024-01-09,California,101.9,2.0,maria27@example.com,False
+Liam Chen,2024-06-18,N.Y.,221.96,2.0,liam28@example.com,False
+John Khan,2024-06-12,Texas,68.48,4.0,john29@example.com,False
+Sofia Müller,2024-03-03,CA,86.09,2.0,aisha105@example.com,False
+Ivan Kim,2024-02-22,Texas,141.99,5.0,aisha105@example.com,False
+Grace Garcia,2024-09-20,Texas,147.78,1.0,grace32@example.com,False
+Grace Chen,2024-02-19,Texas,213.74,2.0,grace33@example.com,False
+John Smith,2024-03-20,CA,108.54,1.0,john34@example.com,False
+Liam Silva,2024-04-16,Unknown,186.72,2.0,liam35@example.com,False
+Carlos Garcia,2024-07-26,NY,169.48,2.0,carlos36@example.com,False
+Ivan Müller,2024-04-16,Texas,233.48,2.0,maria37@example.com,False
+Grace Chen,2024-10-08,N.Y.,108.61,1.0,grace38@example.com,False
+Liam Khan,2024-03-12,Unknown,223.89,1.0,liam39@example.com,False
+John Rossi,2024-06-17,IL,256.42,2.0,john40@example.com,False
+Wei Chen,2024-02-16,Illinois,2652.9,5.0,aisha105@example.com,True
+Grace Silva,2024-05-01,IL,280.95,3.0,grace42@example.com,False
+Noah Dubois,2024-10-10,New York,183.88,4.0,noah43@example.com,False
+Wei Dubois,2024-02-29,New York,295.28,2.0,aisha105@example.com,False
+Noah Rossi,2024-02-23,Illinois,40.07,3.0,noah45@example.com,False
+Noah Rossi,2024-06-18,Illinois,264.12,2.0,noah46@example.com,False
+Carlos Novak,2024-07-14,NY,239.04,2.0,carlos47@example.com,False
+Maria Müller,2024-06-27,NY,261.64,2.0,maria48@example.com,False
+Noah Rossi,2024-10-07,CA,249.59,2.0,noah49@example.com,False
+Ivan Garcia,2024-09-12,CA,187.37,3.0,ivan50@example.com,False
+Maria Rossi,2024-05-17,Illinois,127.39,1.0,maria51@example.com,False
+Ivan Dubois,2024-07-28,New York,149.17,2.0,ivan52@example.com,False
+Aisha Müller,2024-07-25,California,256.34,1.0,aisha53@example.com,False
+Aisha Khan,2024-08-12,Illinois,240.32,3.0,aisha54@example.com,False
+Maria Kim,2024-07-26,Texas,182.52,2.0,maria55@example.com,False
+Liam Garcia,2024-06-26,New York,131.81,5.0,liam56@example.com,False
+Ivan Garcia,2024-02-18,California,139.78,1.0,ivan57@example.com,False
+Olivia Rossi,2024-01-15,California,177.36,3.0,olivia58@example.com,False
+Liam Müller,2024-02-29,California,245.49,3.0,liam59@example.com,False
+Emma Chen,2024-03-25,NY,125.48,4.0,emma60@example.com,False
+Emma Dubois,2024-06-23,Illinois,102.86,2.0,emma61@example.com,False
+Ivan Smith,2024-07-13,Texas,126.1,1.0,aisha105@example.com,False
+Maria Smith,2024-08-05,Texas,288.81,1.0,maria63@example.com,False
+Emma Dubois,2024-10-19,California,282.81,2.0,emma64@example.com,False
+Grace Rossi,2024-08-08,N.Y.,200.42,3.0,grace65@example.com,False
+Ivan Kim,2024-07-28,Illinois,208.32,4.0,ivan66@example.com,False
+Wei Rossi,2024-01-14,California,219.14,2.0,wei67@example.com,False
+Wei Dubois,2024-07-26,NY,79.02,2.0,wei68@example.com,False
+Maria Garcia,2024-01-14,California,216.7,2.0,maria69@example.com,False
+Emma Garcia,2024-01-08,Texas,298.43,4.0,emma70@example.com,False
+Aisha Khan,2024-05-27,Illinois,167.615,1.0,aisha71@example.com,False
+Wei Khan,2024-06-14,Illinois,121.26,1.0,wei72@example.com,False
+Aisha Chen,2024-06-30,CA,313.6,1.0,aisha73@example.com,False
+John Novak,2024-09-11,California,167.615,2.0,john74@example.com,False
+Grace Chen,2024-06-22,California,155.68,2.0,grace75@example.com,False
+Aisha Smith,2024-04-01,California,151.87,2.0,aisha76@example.com,False
+Liam Khan,2024-07-05,CA,177.8,3.0,liam77@example.com,False
+Olivia Chen,2024-04-19,IL,94.2,4.0,aisha105@example.com,False
+Sofia Dubois,2024-03-02,CA,232.07,4.0,sofia79@example.com,False
+Wei Chen,2024-02-17,New York,148.7,4.0,wei80@example.com,False
+Noah Novak,2024-10-11,NY,155.9,4.0,noah81@example.com,False
+Ivan Garcia,2024-02-11,New York,146.29,4.0,ivan82@example.com,False
+Maria Kim,2024-02-11,Texas,233.12,1.0,maria83@example.com,False
+Grace Müller,2024-02-22,New York,150.97,4.0,grace84@example.com,False
+Grace Garcia,2024-09-22,Texas,279.41,2.0,grace85@example.com,False
+Liam Garcia,2024-05-16,California,167.615,2.0,liam86@example.com,False
+Grace Silva,2024-10-20,New York,155.86,2.0,grace87@example.com,False
+Noah Chen,2024-02-16,California,160.62,1.0,noah88@example.com,False
+Noah Garcia,2024-02-05,Unknown,81.52,1.0,noah89@example.com,False
+Noah Silva,2024-01-31,Illinois,186.51,2.0,noah90@example.com,False
+Sofia Chen,2024-01-31,California,289.31,3.0,sofia91@example.com,False
+Sofia Khan,2024-09-05,Texas,204.22,3.0,sofia92@example.com,False
+Carlos Novak,2024-08-15,NY,195.7,2.0,carlos93@example.com,False
+Grace Rossi,2024-06-04,Texas,245.7,2.0,grace94@example.com,False
+Emma Khan,2024-04-25,California,116.35,5.0,emma95@example.com,False
+Maria Novak,2024-07-13,N.Y.,221.72,1.0,maria96@example.com,False
+Emma Novak,2024-01-09,Illinois,167.28,1.0,emma97@example.com,False
+Liam Novak,2024-02-20,California,65.2,4.0,liam98@example.com,False
+Emma Chen,2024-04-26,Illinois,110.47,1.0,emma99@example.com,False
+John Dubois,2024-05-06,New York,167.615,1.0,john100@example.com,False
+Maria Smith,2024-06-03,Texas,190.32,2.0,maria101@example.com,False
+John Garcia,2024-05-09,New York,129.5,2.0,john102@example.com,False
+Wei Chen,2024-05-06,Texas,87.34,3.0,wei103@example.com,False
+Sofia Kim,2024-01-25,California,241.27,2.0,sofia104@example.com,False
+Aisha Garcia,2024-05-15,New York,115.6,3.0,aisha105@example.com,False
+Grace Smith,2024-10-06,Illinois,161.62,3.0,grace106@example.com,False
+John Garcia,2024-06-15,New York,161.41,2.0,john107@example.com,False
+Olivia Silva,2024-07-05,N.Y.,201.7,5.0,olivia108@example.com,False
+Liam Dubois,2024-04-12,New York,235.87,1.0,liam109@example.com,False
+Aisha Rossi,2024-09-06,California,64.57,3.0,aisha105@example.com,False
+John Garcia,2024-09-25,Texas,177.86,1.0,john111@example.com,False
+Sofia Müller,2024-07-21,Illinois,114.58,3.0,sofia112@example.com,False
+Noah Dubois,2024-04-29,New York,178.33,1.0,noah113@example.com,False
+Olivia Müller,2024-05-31,CA,234.59,4.0,olivia114@example.com,False
+John Novak,2024-05-10,IL,212.32,1.0,john115@example.com,False
+Ivan Khan,2024-09-06,California,150.71,2.0,aisha105@example.com,False
+Maria Rossi,2024-09-02,IL,130.71,4.0,maria117@example.com,False
+Grace Khan,2024-03-14,Texas,90.94,2.0,grace118@example.com,False
+Olivia Silva,2024-07-16,New York,136.42,4.0,olivia119@example.com,False
+Liam Dubois,2024-04-13,New York,92.55,1.0,liam120@example.com,False
+John Khan,2024-03-04,N.Y.,418.87,3.0,john121@example.com,True
+Grace Smith,2024-10-03,Texas,60.58,5.0,grace122@example.com,False
+Aisha Novak,2024-07-07,California,69.71,1.0,aisha123@example.com,False
+Maria Kim,2024-03-19,California,60.22,4.0,maria124@example.com,False
+Carlos Khan,2024-02-03,New York,124.12,3.0,carlos125@example.com,False
+Ivan Müller,2024-08-24,Texas,270.85,3.0,ivan126@example.com,False
+Maria Chen,2024-09-16,Unknown,88.15,4.0,maria127@example.com,False
+Ivan Müller,2024-05-15,Unknown,170.37,2.0,carlos128@example.com,False
+Olivia Smith,2024-05-31,California,174.35,2.0,olivia129@example.com,False
+Carlos Kim,2024-01-14,Illinois,137.79,1.0,carlos130@example.com,False
+Maria Garcia,2024-01-29,Illinois,3450.45,1.0,aisha105@example.com,True
+Emma Khan,2024-05-22,Texas,358.34,2.0,emma132@example.com,False
+Grace Silva,2024-05-01,New York,119.7,1.0,grace133@example.com,False
+Sofia Kim,2024-04-05,IL,320.44,4.0,sofia134@example.com,False
+Carlos Müller,2024-01-18,New York,239.59,1.0,carlos135@example.com,False
+Grace Chen,2024-02-23,Illinois,151.14,4.0,grace136@example.com,False
+Noah Smith,2024-06-17,Texas,115.77,1.0,noah137@example.com,False
+Sofia Khan,2024-02-15,California,118.36,3.0,sofia138@example.com,False
+Sofia Müller,2024-04-28,N.Y.,222.44,5.0,sofia139@example.com,False
+Aisha Kim,2024-10-09,N.Y.,148.23,2.0,aisha140@example.com,False
+Noah Garcia,2024-04-27,CA,204.23,2.0,noah141@example.com,False
+Carlos Chen,2024-05-27,Illinois,138.88,3.0,aisha105@example.com,False
+Noah Silva,2024-09-23,Illinois,304.68,4.0,noah143@example.com,False
+John Müller,2024-01-19,IL,215.85,1.0,john144@example.com,False
+Noah Garcia,2024-02-05,New York,176.44,3.0,noah145@example.com,False
+Olivia Novak,2024-01-09,California,184.94,3.0,olivia146@example.com,False
+Carlos Rossi,2024-01-30,Texas,59.33,4.0,carlos147@example.com,False
+Grace Novak,2024-04-07,Texas,287.24,1.0,grace148@example.com,False
+Wei Khan,2024-06-20,IL,104.6,4.0,wei149@example.com,False
+Liam Dubois,2024-10-08,Illinois,129.4,1.0,liam150@example.com,False
+Grace Rossi,2024-05-04,California,122.91,5.0,grace151@example.com,False
+Ivan Müller,2024-01-21,Illinois,93.18,1.0,ivan152@example.com,False
+Ivan Chen,2024-09-23,Texas,131.59,4.0,ivan153@example.com,False
+Olivia Chen,2024-10-25,California,81.22,1.0,olivia154@example.com,False
+Noah Rossi,2024-07-15,Texas,178.77,4.0,noah155@example.com,False
+Wei Kim,2024-02-05,New York,27.21,4.0,wei156@example.com,False
+Grace Garcia,2024-05-27,N.Y.,106.98,3.0,grace157@example.com,False
+Wei Chen,2024-05-06,NY,176.72,1.0,wei158@example.com,False
+Emma Garcia,2024-08-27,New York,252.43,1.0,emma159@example.com,False
+Carlos Rossi,2024-05-08,Texas,103.66,5.0,carlos160@example.com,False
+Noah Chen,2024-01-07,California,242.58,2.0,noah161@example.com,False
+Noah Smith,2024-07-28,CA,158.01,3.0,noah162@example.com,False
+John Müller,2024-05-07,California,137.55,3.0,john163@example.com,False
+Olivia Kim,2024-01-04,NY,322.09,2.0,olivia164@example.com,False
+Olivia Rossi,2024-07-20,Illinois,167.615,3.0,olivia165@example.com,False
+Wei Khan,2024-06-21,Illinois,71.48,4.0,wei166@example.com,False
+John Rossi,2024-08-11,California,95.13,2.0,john167@example.com,False
+Ivan Müller,2024-03-05,Texas,197.6,3.0,aisha168@example.com,False
+Ivan Garcia,2024-07-27,Illinois,62.56,4.0,ivan169@example.com,False
+John Chen,2024-07-09,Texas,94.72,1.0,aisha105@example.com,False
+John Khan,2024-03-30,Texas,164.96,2.0,john171@example.com,False
+Liam Garcia,2024-02-09,California,117.33,3.0,liam172@example.com,False
+Carlos Kim,2024-08-22,Illinois,226.94,2.0,carlos173@example.com,False
+Maria Chen,2024-01-11,California,226.0,1.0,maria174@example.com,False
+John Kim,2024-05-17,Texas,103.62,2.0,john175@example.com,False
+Emma Novak,2024-06-30,Illinois,273.93,3.0,emma176@example.com,False
+Carlos Müller,2024-10-11,Texas,272.26,1.0,carlos177@example.com,False
+Olivia Novak,2024-05-17,Illinois,83.23,2.0,olivia178@example.com,False
+Noah Kim,2024-05-26,New York,250.24,3.0,noah179@example.com,False
+Emma Silva,2024-02-01,California,89.54,3.0,emma180@example.com,False
+Emma Garcia,2024-02-13,Illinois,211.46,1.0,emma181@example.com,False
+Maria Müller,2024-10-08,Texas,102.34,2.0,maria182@example.com,False
+Aisha Garcia,2024-10-10,N.Y.,115.27,1.0,aisha183@example.com,False
+Olivia Dubois,2024-02-08,New York,298.46,1.0,olivia184@example.com,False
+Liam Müller,2024-02-25,California,140.4,3.0,liam185@example.com,False
+Ivan Müller,2024-05-03,NY,106.77,4.0,ivan186@example.com,False
+Sofia Rossi,2024-01-31,Texas,264.1,2.0,sofia187@example.com,False
+Emma Kim,2024-10-05,Texas,176.41,5.0,emma188@example.com,False
+Sofia Müller,2024-07-27,NY,57.55,4.0,sofia189@example.com,False
+John Smith,2024-06-18,Illinois,167.26,2.0,john190@example.com,False
+Maria Silva,2024-08-29,New York,117.53,3.0,maria191@example.com,False
+Wei Smith,2024-07-28,California,257.56,2.0,wei192@example.com,False
+Liam Dubois,2024-09-27,Texas,347.95,1.0,liam193@example.com,False
+Emma Silva,2024-04-26,California,59.74,1.0,emma194@example.com,False
+Carlos Chen,2024-09-07,CA,185.22,1.0,carlos195@example.com,False
+Emma Khan,2024-01-17,NY,141.1,2.0,emma196@example.com,False
+Carlos Dubois,2024-03-17,California,119.83,3.0,aisha105@example.com,False
+Emma Smith,2024-07-24,Illinois,183.49,2.0,emma198@example.com,False
+Wei Dubois,2024-07-15,California,167.615,5.0,wei199@example.com,False
+Ivan Müller,2024-02-16,New York,481.07,2.0,emma200@example.com,True
+Ivan Müller,2024-03-28,Texas,241.9,1.0,noah201@example.com,False
+Emma Silva,2024-04-06,New York,298.88,1.0,emma202@example.com,False
+Sofia Rossi,2024-09-24,New York,77.04,3.0,sofia203@example.com,False
+Ivan Kim,2024-03-12,Texas,80.19,4.0,ivan204@example.com,False
+Emma Garcia,2024-01-26,N.Y.,199.47,1.0,emma205@example.com,False
+Liam Müller,2024-03-22,N.Y.,235.06,3.0,liam206@example.com,False
+Grace Müller,2024-04-14,California,170.58,3.0,grace207@example.com,False
+Wei Rossi,2024-03-31,IL,157.15,1.0,wei208@example.com,False
+Noah Novak,2024-03-30,New York,233.77,2.0,noah209@example.com,False
+Aisha Dubois,2024-02-24,California,61.61,1.0,aisha210@example.com,False
+Grace Garcia,2024-03-20,IL,73.75,2.0,grace211@example.com,False
+Aisha Rossi,2024-01-24,California,165.46,3.0,aisha212@example.com,False
+John Silva,2024-09-16,New York,236.94,1.0,john213@example.com,False
+Emma Chen,2024-06-20,NY,198.73,5.0,emma214@example.com,False
+John Rossi,2024-06-03,California,295.6,3.0,john215@example.com,False
+Noah Chen,2024-02-03,California,302.57,1.0,noah216@example.com,False
+Carlos Novak,2024-10-12,New York,216.37,2.0,carlos217@example.com,False
+Aisha Chen,2024-02-19,Texas,145.72,1.0,aisha218@example.com,False
+Ivan Müller,2024-05-22,New York,136.11,2.0,wei219@example.com,False
+Noah Garcia,2024-01-10,Illinois,163.1,1.0,noah220@example.com,False
+Aisha Dubois,2024-02-14,Illinois,361.46,2.0,aisha221@example.com,False
+Maria Smith,2024-08-17,Illinois,340.98,3.0,maria222@example.com,False
+John Smith,2024-09-18,Illinois,181.65,3.0,john223@example.com,False
+Ivan Müller,2024-02-14,CA,198.1,2.0,aisha224@example.com,False
+Ivan Chen,2024-02-18,N.Y.,196.0,1.0,aisha105@example.com,False
+Maria Kim,2024-05-07,California,167.615,2.0,maria226@example.com,False
+Olivia Smith,2024-08-01,Illinois,266.62,1.0,olivia227@example.com,False
+Emma Dubois,2024-06-13,Texas,151.11,4.0,emma228@example.com,False
+Aisha Khan,2024-06-13,CA,183.95,2.0,aisha229@example.com,False
+Olivia Khan,2024-02-09,Texas,55.23,1.0,olivia230@example.com,False
+Olivia Müller,2024-01-07,New York,208.58,4.0,olivia231@example.com,False
+Carlos Kim,2024-01-13,Texas,346.72,2.0,carlos232@example.com,False
+Aisha Rossi,2024-02-26,N.Y.,177.62,4.0,aisha233@example.com,False
+Noah Rossi,2024-05-28,California,56.19,4.0,noah234@example.com,False
+Ivan Müller,2024-03-24,California,208.18,1.0,carlos235@example.com,False
+Sofia Kim,2024-10-24,Unknown,123.18,5.0,sofia236@example.com,False
+Grace Chen,2024-04-26,Texas,96.43,4.0,grace237@example.com,False
+Liam Smith,2024-02-22,Illinois,315.88,4.0,liam238@example.com,False
+Emma Müller,2024-09-30,California,380.18,2.0,emma239@example.com,False
+Wei Rossi,2024-02-07,New York,54.84,2.0,wei240@example.com,False
+Ivan Chen,2024-07-30,California,171.11,2.0,ivan241@example.com,False
+Grace Smith,2024-04-28,New York,494.22,4.0,grace242@example.com,True
+Olivia Silva,2024-10-02,Illinois,149.73,4.0,olivia243@example.com,False
+Liam Kim,2024-10-02,N.Y.,100.27,2.0,liam244@example.com,False
+Carlos Silva,2024-04-02,New York,91.69,3.0,carlos245@example.com,False
+Olivia Smith,2024-07-14,Texas,180.16,3.0,olivia246@example.com,False
+Wei Kim,2024-09-10,NY,325.83,2.0,wei247@example.com,False
+Grace Silva,2024-05-20,Texas,48.89,2.0,grace248@example.com,False
+Liam Müller,2024-08-31,California,217.27,3.0,liam249@example.com,False
+Ivan Garcia,2024-02-27,NY,221.21,1.0,ivan250@example.com,False
+Sofia Dubois,2024-09-14,Texas,113.27,4.0,sofia251@example.com,False
+Aisha Garcia,2024-09-02,NY,214.66,1.0,aisha252@example.com,False
+Emma Novak,2024-06-04,NY,163.74,1.0,emma253@example.com,False
+Wei Rossi,2024-08-26,N.Y.,75.98,1.0,aisha105@example.com,False
+Ivan Khan,2024-10-10,California,235.47,1.0,ivan255@example.com,False
+Ivan Müller,2024-09-15,Illinois,335.05,2.0,noah256@example.com,False
+Liam Khan,2024-03-27,Texas,266.3,5.0,liam257@example.com,False
+Noah Dubois,2024-10-03,N.Y.,160.78,1.0,noah258@example.com,False
+Noah Chen,2024-07-02,New York,193.65,2.0,noah259@example.com,False
+Ivan Khan,2024-07-08,Texas,83.8,2.0,ivan260@example.com,False
+Ivan Novak,2024-05-19,NY,170.66,1.0,ivan261@example.com,False
+John Kim,2024-06-16,Texas,167.615,1.0,john262@example.com,False
+Carlos Garcia,2024-07-24,California,344.48,3.0,carlos263@example.com,False
+Noah Khan,2024-03-15,California,276.8,1.0,noah264@example.com,False
+Grace Rossi,2024-03-21,California,153.96,4.0,aisha105@example.com,False
+Emma Chen,2024-01-29,CA,79.44,2.0,aisha105@example.com,False
+Olivia Silva,2024-08-11,California,354.27,2.0,olivia267@example.com,False
+Liam Dubois,2024-01-18,New York,53.8,1.0,liam268@example.com,False
+Grace Khan,2024-02-12,New York,238.54,1.0,aisha105@example.com,False
+Aisha Rossi,2024-08-07,California,30.63,2.0,aisha270@example.com,False
+Emma Garcia,2024-03-14,Texas,159.31,4.0,emma271@example.com,False
+Liam Müller,2024-04-05,California,239.15,1.0,liam272@example.com,False
+Carlos Khan,2024-02-19,Illinois,152.13,2.0,carlos273@example.com,False
+John Rossi,2024-08-28,Texas,2420.4,2.0,john274@example.com,True
+Ivan Smith,2024-08-21,California,196.54,2.0,ivan275@example.com,False
+Wei Novak,2024-05-14,California,174.26,5.0,wei276@example.com,False
+Liam Novak,2024-06-11,N.Y.,234.89,2.0,liam277@example.com,False
+Grace Rossi,2024-01-27,Illinois,131.7,3.0,grace278@example.com,False
+Emma Müller,2024-08-26,Illinois,224.33,2.0,emma279@example.com,False
+Ivan Silva,2024-09-07,Texas,182.39,3.0,ivan280@example.com,False
+Carlos Khan,2024-09-20,Texas,384.78,3.0,carlos281@example.com,False
+Liam Novak,2024-04-02,IL,61.93,3.0,liam282@example.com,False
+Olivia Garcia,2024-07-01,Unknown,308.11,1.0,olivia283@example.com,False
+John Garcia,2024-03-18,Illinois,301.25,1.0,john284@example.com,False
+Sofia Chen,2024-02-02,Illinois,167.615,3.0,sofia285@example.com,False
+Sofia Garcia,2024-04-14,Unknown,4300.8,1.0,sofia286@example.com,True
+Maria Chen,2024-10-17,New York,221.4,4.0,maria287@example.com,False
+Noah Rossi,2024-01-04,New York,267.38,4.0,noah288@example.com,False
+Ivan Garcia,2024-03-07,California,68.18,2.0,ivan289@example.com,False
+Aisha Smith,2024-10-13,New York,123.96,1.0,aisha290@example.com,False
+Liam Silva,2024-06-19,New York,194.11,2.0,liam291@example.com,False
+Emma Garcia,2024-08-12,CA,2244.15,4.0,emma292@example.com,True
+Liam Garcia,2024-04-24,N.Y.,209.62,1.0,liam293@example.com,False
+Ivan Garcia,2024-08-01,Texas,94.62,2.0,ivan294@example.com,False
+John Müller,2024-07-31,California,139.83,1.0,john295@example.com,False
+John Dubois,2024-04-27,Illinois,238.91,4.0,john296@example.com,False
+Aisha Rossi,2024-08-11,California,545.84,1.0,aisha297@example.com,True
+Wei Smith,2024-09-30,Texas,214.47,1.0,wei298@example.com,False
+Noah Müller,2024-03-07,New York,236.88,2.0,noah299@example.com,False
+Emma Chen,2024-07-12,Illinois,126.75,2.0,emma300@example.com,False
+Sofia Novak,2024-09-24,California,129.88,1.0,sofia301@example.com,False
+John Silva,2024-01-28,California,188.77,2.0,john302@example.com,False
+Ivan Müller,2024-08-13,CA,190.0,5.0,ivan303@example.com,False
+Sofia Dubois,2024-03-20,New York,148.64,1.0,sofia304@example.com,False
+John Kim,2024-05-02,California,189.17,1.0,john305@example.com,False
+John Garcia,2024-01-28,California,58.69,4.0,john306@example.com,False
+Ivan Müller,2024-03-13,New York,43.17,2.0,emma307@example.com,False
+Liam Kim,2024-04-17,CA,105.14,2.0,liam308@example.com,False
+Noah Garcia,2024-06-08,California,123.58,1.0,noah309@example.com,False
+Liam Dubois,2024-10-19,California,320.08,1.0,liam310@example.com,False
+Olivia Novak,2024-02-13,California,229.71,1.0,olivia311@example.com,False
+Sofia Chen,2024-01-15,Texas,54.95,2.0,sofia312@example.com,False
+Grace Garcia,2024-02-11,Texas,187.04,3.0,grace313@example.com,False
+Grace Kim,2024-09-23,Illinois,313.57,3.0,grace314@example.com,False
+Wei Rossi,2024-04-10,Texas,47.28,1.0,wei315@example.com,False
+Olivia Smith,2024-04-24,New York,137.3,1.0,olivia316@example.com,False
+Ivan Müller,2024-02-15,Unknown,92.59,1.0,aisha317@example.com,False
+Olivia Chen,2024-02-15,IL,21.89,1.0,olivia318@example.com,False
+Ivan Müller,2024-05-30,California,162.08,4.0,ivan319@example.com,False
+Noah Novak,2024-10-23,California,259.34,2.0,noah320@example.com,False
+Ivan Smith,2024-10-04,IL,154.57,3.0,ivan321@example.com,False
+Ivan Smith,2024-04-10,N.Y.,167.615,2.0,ivan322@example.com,False
+Carlos Garcia,2024-02-01,New York,203.64,1.0,aisha105@example.com,False
+Noah Dubois,2024-05-12,NY,141.04,5.0,noah324@example.com,False
+John Rossi,2024-07-22,Unknown,115.86,3.0,john325@example.com,False
+Wei Silva,2024-07-13,Unknown,139.53,2.0,wei326@example.com,False
+Noah Garcia,2024-06-26,New York,167.615,2.0,noah327@example.com,False
+Emma Müller,2024-09-02,Illinois,56.2,2.0,emma328@example.com,False
+Aisha Garcia,2024-10-10,Illinois,86.51,3.0,aisha329@example.com,False
+Sofia Silva,2024-02-19,Illinois,99.17,2.0,sofia330@example.com,False
+Grace Dubois,2024-07-25,Texas,73.7,2.0,grace331@example.com,False
+John Chen,2024-06-01,California,167.615,4.0,john332@example.com,False
+Olivia Novak,2024-03-15,California,59.37,2.0,olivia333@example.com,False
+Noah Novak,2024-10-17,N.Y.,172.32,4.0,noah334@example.com,False
+Emma Khan,2024-09-13,NY,167.615,1.0,emma335@example.com,False
+Emma Smith,2024-10-03,New York,177.58,3.0,aisha105@example.com,False
+Liam Novak,2024-10-18,New York,126.4,1.0,liam337@example.com,False
+Olivia Dubois,2024-08-01,Texas,265.11,3.0,olivia338@example.com,False
+Sofia Silva,2024-02-14,N.Y.,2553.9,1.0,sofia339@example.com,True
+Maria Chen,2024-01-09,Unknown,69.76,2.0,maria340@example.com,False
+John Kim,2024-05-04,NY,95.43,1.0,john341@example.com,False
+Carlos Kim,2024-02-13,NY,38.27,2.0,carlos342@example.com,False
+Aisha Novak,2024-05-26,New York,133.71,2.0,aisha343@example.com,False
+Carlos Dubois,2024-05-11,California,76.51,5.0,carlos344@example.com,False
+Aisha Novak,2024-04-21,New York,167.615,4.0,aisha345@example.com,False
+Maria Silva,2024-03-26,NY,418.9,2.0,maria346@example.com,True
+Liam Silva,2024-09-20,NY,283.98,2.0,liam347@example.com,False
+John Müller,2024-09-23,Unknown,179.26,4.0,john348@example.com,False
+Maria Chen,2024-02-20,California,184.98,3.0,maria349@example.com,False
+Olivia Rossi,2024-05-09,California,147.55,3.0,olivia350@example.com,False
+Liam Silva,2024-08-27,Illinois,66.0,4.0,aisha105@example.com,False
+Emma Rossi,2024-05-08,Texas,309.28,3.0,emma352@example.com,False
+Grace Khan,2024-09-09,California,159.58,1.0,grace353@example.com,False
+Emma Silva,2024-06-26,Illinois,230.74,1.0,emma354@example.com,False
+Wei Novak,2024-01-13,New York,89.21,1.0,wei355@example.com,False
+Ivan Chen,2024-08-04,CA,81.03,3.0,ivan356@example.com,False
+Ivan Novak,2024-07-07,New York,94.22,2.0,ivan357@example.com,False
+Emma Dubois,2024-07-28,New York,42.07,2.0,emma358@example.com,False
+Grace Kim,2024-04-02,California,57.74,2.0,grace359@example.com,False
+John Dubois,2024-07-27,Texas,225.54,2.0,john360@example.com,False
+Ivan Müller,2024-03-18,Texas,241.9,1.0,ivan361@example.com,False
+Grace Novak,2024-05-11,New York,278.66,4.0,grace362@example.com,False
+John Chen,2024-10-21,California,92.67,2.0,john363@example.com,False
+Olivia Smith,2024-10-05,Illinois,134.48,3.0,olivia364@example.com,False
+Aisha Müller,2024-10-24,Illinois,191.46,1.0,aisha365@example.com,False
+Ivan Müller,2024-08-09,New York,278.72,2.0,grace366@example.com,False
+Ivan Smith,2024-07-10,IL,151.74,1.0,ivan367@example.com,False
+Noah Silva,2024-05-30,Texas,143.02,4.0,noah368@example.com,False
+Wei Garcia,2024-08-17,Texas,185.73,2.0,wei369@example.com,False
+Ivan Müller,2024-04-22,Illinois,109.38,1.0,aisha370@example.com,False
+Wei Garcia,2024-07-04,NY,260.01,3.0,wei371@example.com,False
+Ivan Müller,2024-09-12,California,235.78,2.0,carlos372@example.com,False
+Emma Müller,2024-02-11,NY,214.81,4.0,emma373@example.com,False
+Olivia Smith,2024-09-27,Texas,319.27,1.0,olivia374@example.com,False
+Liam Rossi,2024-01-11,New York,167.615,4.0,liam375@example.com,False
+Olivia Novak,2024-06-17,New York,221.6,2.0,aisha105@example.com,False
+Liam Kim,2024-01-01,Texas,216.96,3.0,liam377@example.com,False
+Wei Novak,2024-03-03,Illinois,113.11,3.0,wei378@example.com,False
+Sofia Kim,2024-05-02,California,111.5,3.0,sofia379@example.com,False
+John Müller,2024-09-24,Illinois,289.61,2.0,john380@example.com,False
+Noah Müller,2024-05-22,New York,203.01,4.0,noah381@example.com,False
+Maria Silva,2024-03-11,Texas,178.3,2.0,maria382@example.com,False
+Aisha Smith,2024-05-19,California,274.01,3.0,aisha383@example.com,False
+Carlos Dubois,2024-09-21,California,509.26,2.0,carlos384@example.com,True
+Aisha Kim,2024-07-28,California,56.67,2.0,aisha385@example.com,False
+Aisha Rossi,2024-09-16,California,82.84,5.0,aisha386@example.com,False
+Grace Garcia,2024-10-15,California,163.47,1.0,grace387@example.com,False
+Grace Dubois,2024-09-02,IL,170.13,1.0,grace388@example.com,False
+Carlos Kim,2024-03-03,California,51.57,3.0,carlos389@example.com,False
+Grace Müller,2024-03-01,New York,143.11,5.0,grace390@example.com,False
+Sofia Kim,2024-04-01,New York,306.38,2.0,aisha105@example.com,False
+Noah Khan,2024-07-06,Texas,25.32,4.0,noah392@example.com,False
+Emma Silva,2024-03-15,New York,37.22,2.0,emma393@example.com,False
+Emma Khan,2024-07-20,Texas,52.0,4.0,emma394@example.com,False
+Grace Rossi,2024-08-01,California,136.86,2.0,grace395@example.com,False
+Sofia Kim,2024-08-20,NY,264.74,1.0,sofia396@example.com,False
+Olivia Silva,2024-03-31,Illinois,198.4,4.0,olivia397@example.com,False
+Emma Garcia,2024-01-27,NY,257.46,3.0,aisha105@example.com,False
+John Kim,2024-02-12,California,128.66,4.0,john399@example.com,False
+Liam Müller,2024-09-07,Illinois,210.44,4.0,liam400@example.com,False
+Maria Smith,2024-02-03,Illinois,97.83,1.0,maria401@example.com,False
+Olivia Khan,2024-10-11,California,158.07,1.0,olivia402@example.com,False
+Aisha Müller,2024-09-19,California,111.52,1.0,aisha403@example.com,False
+Ivan Rossi,2024-10-15,NY,175.91,2.0,ivan404@example.com,False
+Olivia Silva,2024-02-03,Texas,154.66,2.0,olivia405@example.com,False
+Ivan Müller,2024-10-15,NY,112.52,3.0,ivan406@example.com,False
+Olivia Smith,2024-06-18,Unknown,157.69,2.0,olivia407@example.com,False
+Maria Silva,2024-01-11,Illinois,94.01,3.0,maria408@example.com,False
+Maria Garcia,2024-07-08,CA,122.79,1.0,maria409@example.com,False
+Olivia Müller,2024-09-11,IL,265.19,4.0,olivia410@example.com,False
+Sofia Rossi,2024-04-03,NY,322.35,3.0,sofia411@example.com,False
+Ivan Müller,2024-09-21,Illinois,148.26,5.0,emma412@example.com,False
+Liam Dubois,2024-01-02,California,131.9,2.0,liam413@example.com,False
+Ivan Müller,2024-05-13,New York,238.6,3.0,ivan414@example.com,False
+Maria Smith,2024-10-21,New York,99.51,1.0,maria415@example.com,False
+Noah Rossi,2024-06-11,Illinois,87.89,2.0,noah416@example.com,False
+Grace Dubois,2024-03-15,New York,284.43,1.0,grace417@example.com,False
+Aisha Chen,2024-03-09,Illinois,120.25,3.0,aisha418@example.com,False
+Sofia Müller,2024-10-22,New York,3634.35,1.0,sofia419@example.com,True
+Carlos Müller,2024-01-11,California,138.06,2.0,aisha105@example.com,False
+Olivia Garcia,2024-01-27,Texas,267.79,1.0,olivia421@example.com,False
+Ivan Smith,2024-04-27,Illinois,188.91,1.0,ivan422@example.com,False
+Carlos Silva,2024-03-06,California,90.57,2.0,carlos423@example.com,False
+Liam Chen,2024-04-07,California,107.74,2.0,liam424@example.com,False
+Sofia Kim,2024-04-23,California,187.41,2.0,sofia425@example.com,False
+Olivia Khan,2024-06-19,New York,66.15,3.0,olivia426@example.com,False
+Ivan Müller,2024-04-03,IL,140.39,5.0,john427@example.com,False
+Wei Chen,2024-09-28,New York,181.01,1.0,wei428@example.com,False
+Olivia Silva,2024-04-05,IL,135.29,2.0,olivia429@example.com,False
+Liam Garcia,2024-06-07,CA,239.65,2.0,liam430@example.com,False
+Olivia Chen,2024-10-12,California,165.35,1.0,olivia431@example.com,False
+Aisha Dubois,2024-07-29,California,289.49,2.0,aisha432@example.com,False
+Carlos Khan,2024-09-30,Illinois,179.86,4.0,carlos433@example.com,False
+Maria Silva,2024-03-29,N.Y.,47.55,4.0,maria434@example.com,False
+Olivia Smith,2024-06-29,NY,189.25,3.0,olivia435@example.com,False
+Maria Dubois,2024-03-06,Texas,252.65,2.0,maria436@example.com,False
+John Chen,2024-10-13,Illinois,75.56,4.0,john437@example.com,False
+Liam Chen,2024-09-07,New York,230.57,4.0,liam438@example.com,False
+Grace Khan,2024-09-17,California,194.27,3.0,grace439@example.com,False
+Grace Silva,2024-07-23,New York,373.27,2.0,grace440@example.com,False
+Wei Garcia,2024-04-30,Texas,211.53,4.0,wei441@example.com,False
+Wei Silva,2024-07-05,NY,179.16,3.0,wei442@example.com,False
+Emma Garcia,2024-07-19,Illinois,148.87,3.0,emma443@example.com,False
+Noah Chen,2024-09-07,California,140.02,1.0,noah444@example.com,False
+Emma Chen,2024-08-22,California,96.62,1.0,emma445@example.com,False
+Carlos Dubois,2024-10-20,NY,142.86,2.0,carlos446@example.com,False
+Aisha Smith,2024-07-22,New York,117.05,3.0,aisha447@example.com,False
+Wei Silva,2024-07-05,Illinois,76.87,5.0,wei448@example.com,False
+Ivan Müller,2024-04-05,New York,175.17,1.0,ivan449@example.com,False
+Emma Chen,2024-03-05,California,162.38,1.0,emma450@example.com,False
+Emma Kim,2024-10-21,NY,75.98,4.0,emma451@example.com,False
+Maria Garcia,2024-10-14,CA,387.08,1.0,maria452@example.com,False
+Aisha Dubois,2024-05-15,Unknown,240.07,1.0,aisha453@example.com,False
+Ivan Müller,2024-10-10,IL,215.62,3.0,liam454@example.com,False
+Ivan Novak,2024-03-17,Texas,236.41,2.0,ivan455@example.com,False
+Aisha Garcia,2024-01-30,California,160.1,2.0,aisha456@example.com,False
+Emma Garcia,2024-04-24,Texas,60.51,1.0,emma457@example.com,False
+Aisha Khan,2024-09-14,IL,167.615,2.0,aisha458@example.com,False
+Noah Kim,2024-09-12,California,246.87,1.0,noah459@example.com,False
+Sofia Kim,2024-05-12,CA,118.65,4.0,sofia460@example.com,False
+Olivia Silva,2024-06-02,California,147.17,5.0,olivia461@example.com,False
+Ivan Müller,2024-02-12,California,167.95,4.0,sofia462@example.com,False
+Sofia Khan,2024-07-14,Texas,143.78,4.0,sofia463@example.com,False
+Liam Rossi,2024-02-07,California,172.23,4.0,liam464@example.com,False
+Aisha Smith,2024-03-17,IL,167.615,1.0,aisha465@example.com,False
+Wei Chen,2024-05-02,New York,214.82,1.0,wei466@example.com,False
+Liam Dubois,2024-04-05,New York,152.19,2.0,liam467@example.com,False
+Grace Müller,2024-01-22,New York,224.39,2.0,aisha105@example.com,False
+Grace Chen,2024-01-06,Illinois,183.14,2.0,grace469@example.com,False
+John Garcia,2024-03-05,Unknown,95.92,1.0,john470@example.com,False
+Ivan Müller,2024-08-01,Illinois,369.04,3.0,ivan471@example.com,False
+Grace Müller,2024-07-20,Texas,163.68,1.0,grace472@example.com,False
+Maria Dubois,2024-01-23,Texas,466.68,4.0,maria473@example.com,True
+Noah Khan,2024-07-14,IL,167.615,5.0,noah474@example.com,False
+Liam Khan,2024-09-04,California,429.6,2.0,liam475@example.com,True
+Olivia Khan,2024-09-14,Texas,105.99,3.0,olivia476@example.com,False
+Ivan Chen,2024-04-16,New York,2602.35,2.0,ivan477@example.com,True
+Wei Müller,2024-04-24,New York,212.26,3.0,wei478@example.com,False
+Maria Chen,2024-06-04,N.Y.,197.81,4.0,aisha105@example.com,False
+Carlos Garcia,2024-10-19,New York,106.04,5.0,carlos480@example.com,False
+Sofia Smith,2024-04-29,IL,71.51,4.0,sofia481@example.com,False
+Emma Khan,2024-04-17,New York,236.46,3.0,emma482@example.com,False
+Wei Garcia,2024-10-12,Unknown,148.82,3.0,wei483@example.com,False
+Noah Khan,2024-04-27,Texas,167.615,3.0,noah484@example.com,False
+Olivia Silva,2024-10-07,IL,73.01,4.0,olivia485@example.com,False
+Carlos Smith,2024-10-01,Texas,148.82,3.0,aisha105@example.com,False
+Wei Rossi,2024-01-31,Illinois,139.46,2.0,wei487@example.com,False
+Olivia Müller,2024-04-15,Unknown,202.62,2.0,olivia488@example.com,False
+Grace Novak,2024-04-22,California,302.04,1.0,grace489@example.com,False
+Grace Rossi,2024-06-26,IL,167.615,2.0,grace490@example.com,False
+Maria Müller,2024-08-02,Illinois,212.7,3.0,maria491@example.com,False
+Sofia Silva,2024-01-29,Illinois,96.57,2.0,sofia492@example.com,False
+Grace Novak,2024-02-24,California,154.11,1.0,grace493@example.com,False
+Noah Kim,2024-04-07,California,287.62,3.0,noah494@example.com,False
+Grace Garcia,2024-07-12,Texas,124.36,3.0,grace495@example.com,False
+Liam Novak,2024-08-14,California,390.41,2.0,liam496@example.com,False
+Maria Silva,2024-09-28,Illinois,122.49,1.0,maria497@example.com,False
+Olivia Dubois,2024-03-31,CA,230.57,1.0,olivia498@example.com,False
+Ivan Silva,2024-09-19,Texas,362.87,4.0,ivan499@example.com,False
+Aisha Chen,2024-01-14,Texas,91.08,3.0,aisha500@example.com,False
+Aisha Smith,2024-01-03,New York,99.39,1.0,aisha501@example.com,False
+Noah Khan,2024-09-28,California,87.94,2.0,noah502@example.com,False
+Sofia Novak,2024-07-13,Illinois,209.03,2.0,sofia503@example.com,False
+Liam Garcia,2024-07-14,Illinois,288.32,1.0,liam504@example.com,False
+Grace Chen,2024-04-30,Illinois,355.1,4.0,aisha105@example.com,False
+Carlos Novak,2024-06-13,New York,244.88,2.0,carlos506@example.com,False
+Olivia Rossi,2024-01-06,Illinois,49.29,3.0,olivia507@example.com,False
+Ivan Müller,2024-02-21,California,171.01,1.0,grace508@example.com,False
+Wei Smith,2024-05-20,NY,156.7,2.0,wei509@example.com,False
+Maria Khan,2024-08-07,IL,85.53,4.0,aisha105@example.com,False
+Olivia Silva,2024-06-04,Unknown,226.9,2.0,olivia511@example.com,False
+John Khan,2024-08-25,California,59.07,2.0,john512@example.com,False
+Olivia Dubois,2024-10-05,California,148.89,3.0,olivia513@example.com,False
+John Garcia,2024-02-03,New York,107.01,4.0,john514@example.com,False
+Olivia Rossi,2024-01-16,California,85.29,4.0,olivia515@example.com,False
+Liam Smith,2024-09-21,Illinois,251.13,4.0,liam516@example.com,False
+Ivan Smith,2024-06-04,CA,77.81,2.0,ivan517@example.com,False
+Ivan Müller,2024-03-08,CA,181.82,1.0,ivan518@example.com,False
+Maria Müller,2024-01-18,Texas,196.25,2.0,maria519@example.com,False

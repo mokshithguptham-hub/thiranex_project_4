@@ -1,0 +1,536 @@
+ Customer Name,order_date,STATE,AMOUNT ($),Qty,email
+Sofia Smith,19-Apr-2024,NY,228.61,4.0,sofia0@example.com
+Grace Garcia,2024-02-05,CA,$163.53,3.0,grace1@example.com
+olivia garcia,2024-08-15,Texas,$144.69,1.0,olivia2@example.com
+OLIVIA CHEN,06/04/2024,CA,176.01,1.0,olivia3@example.com
+liam smith,2024-04-26,ILLINOIS,$207.24,3.0,liam4@example.com
+JOHN ROSSI,05/24/2024,ILLINOIS,$124.46,2.0,john5@example.com
+wei garcia,03/20/2024,California,84.23,4.0,wei6@example.com
+Ivan Müller,03-25-24,TX,69.61,1.0,ivan7@example.com
+emma dubois,10/21/2024,texas,196.88,3.0,emma8@example.com
+CARLOS GARCIA,09/21/2024,NY,126.64,5.0,carlos9@example.com
+  Grace Silva  ,2024-09-10,Illinois,$35.83,1.0,grace10@example.com
+Liam Garcia,2024-06-11,NY,296.66,3.0,liam11@example.com
+aisha kim,2024-02-07,Illinois,119.48,3.0,aisha12@example.com
+Grace Chen,2024-06-22,Texas,$296.83,1.0,grace13@example.com
+wei smith,09-20-24,illinois,$97.07,2.0,wei14@example.com
+JOHN DUBOIS,30-May-2024,ILLINOIS,275.61,3.0,john15@example.com
+grace kim,15-Aug-2024,illinois,113.58,2.0,grace16@example.com
+  Sofia Novak  ,10-Jul-2024,ILLINOIS,$112.45,2.0,sofia17@example.com
+Grace Müller,15-Jul-2024,illinois,90.61,1.0,grace18@example.com
+Olivia Dubois,03/14/2024,NY,$145.34,2.0,olivia19@example.com
+john silva,2024-08-26,NEW YORK,$197.04,1.0,john20@example.com
+JOHN SILVA,10/07/2024,,$107.50,,john21@example.com
+  Emma Müller  ,21-Jul-2024,Calif.,185.04,2.0,emma22@example.com
+OLIVIA CHEN,30-Apr-2024,IL,372.01,4.0,olivia23@example.com
+AISHA GARCIA,09/04/2024,california,331.59,1.0,aisha24@example.com
+John Khan,09-19-24,Illinois,"$2,136.15",2.0,john25@example.com
+Liam Dubois,03-07-24,New York,150.78,3.0,liam26@example.com
+MARIA ROSSI,2024-01-09,CALIFORNIA,101.9,2.0,maria27@example.com
+Liam Chen,06-18-24,N.Y.,$221.96,2.0,liam28@example.com
+JOHN KHAN,2024-06-12,Texas,68.48,4.0,john29@example.com
+Sofia Müller,2024-03-03,CA,$86.09,2.0,
+IVAN KIM,2024-02-22,Texas,$141.99,5.0,
+GRACE GARCIA,2024-09-20,texas,$147.78,1.0,grace32@example.com
+Grace Chen,2024-02-19,TEXAS,$213.74,2.0,grace33@example.com
+john smith,2024-03-20,CA,108.54,1.0,john34@example.com
+  Liam Silva  ,16-Apr-2024,,$186.72,2.0,liam35@example.com
+Carlos Garcia,07-26-24,NY,$169.48,2.0,carlos36@example.com
+,04/16/2024,texas,$233.48,2.0,maria37@example.com
+grace chen,2024-10-08,N.Y.,108.61,1.0,grace38@example.com
+  Liam Khan  ,03-12-24,,223.89,1.0,liam39@example.com
+JOHN ROSSI,06-17-24,IL,256.42,2.0,john40@example.com
+WEI CHEN,16-Feb-2024,ILLINOIS,"$2,652.90",5.0,
+  Grace Silva  ,05/01/2024,IL,$280.95,3.0,grace42@example.com
+NOAH DUBOIS,10/10/2024,new york,$183.88,4.0,noah43@example.com
+Wei Dubois,29-Feb-2024,New York,295.28,2.0,
+Noah Rossi,23-Feb-2024,Illinois,40.07,3.0,noah45@example.com
+noah rossi,18-Jun-2024,Illinois,264.12,2.0,noah46@example.com
+CARLOS NOVAK,07/14/2024,NY,239.04,,carlos47@example.com
+maria müller,06/27/2024,NY,261.64,2.0,maria48@example.com
+noah rossi,07-Oct-2024,CA,249.59,2.0,noah49@example.com
+IVAN GARCIA,09-12-24,CA,$187.37,3.0,ivan50@example.com
+MARIA ROSSI,17-May-2024,illinois,127.39,1.0,maria51@example.com
+ivan dubois,07/28/2024,new york,$149.17,2.0,ivan52@example.com
+Aisha Müller,07-25-24,California,256.34,1.0,aisha53@example.com
+Aisha Khan,08/12/2024,ILLINOIS,$240.32,3.0,aisha54@example.com
+  Maria Kim  ,2024-07-26,texas,$182.52,2.0,maria55@example.com
+  Liam Garcia  ,06/26/2024,new york,131.81,5.0,liam56@example.com
+ivan garcia,02-18-24,Calif.,$139.78,1.0,ivan57@example.com
+  Olivia Rossi  ,2024-01-15,CALIFORNIA,177.36,3.0,olivia58@example.com
+LIAM MÜLLER,29-Feb-2024,California,$245.49,3.0,liam59@example.com
+emma chen,03/25/2024,NY,125.48,4.0,emma60@example.com
+EMMA DUBOIS,23-Jun-2024,ILLINOIS,$102.86,2.0,emma61@example.com
+IVAN SMITH,13-Jul-2024,texas,126.1,1.0,
+Maria Smith,08-05-24,texas,$288.81,1.0,maria63@example.com
+emma dubois,2024-10-19,California,$282.81,2.0,emma64@example.com
+GRACE ROSSI,08/08/2024,N.Y.,200.42,3.0,grace65@example.com
+ivan kim,2024-07-28,Illinois,208.32,4.0,ivan66@example.com
+Wei Rossi,14-Jan-2024,CALIFORNIA,$219.14,2.0,wei67@example.com
+Wei Dubois,2024-07-26,NY,$79.02,,wei68@example.com
+MARIA GARCIA,14-Jan-2024,Calif.,$216.70,2.0,maria69@example.com
+EMMA GARCIA,01-08-24,texas,298.43,4.0,emma70@example.com
+  Aisha Khan  ,05/27/2024,ILLINOIS,,1.0,aisha71@example.com
+WEI KHAN,06-14-24,Illinois,121.26,1.0,wei72@example.com
+aisha chen,30-Jun-2024,CA,$313.60,1.0,aisha73@example.com
+  John Novak  ,2024-09-11,California,,2.0,john74@example.com
+grace chen,2024-06-22,Calif.,$155.68,2.0,grace75@example.com
+Aisha Smith,2024-04-01,california,$151.87,2.0,aisha76@example.com
+  Liam Khan  ,05-Jul-2024,CA,$177.80,3.0,liam77@example.com
+Olivia Chen,19-Apr-2024,IL,94.2,4.0,
+sofia dubois,03/02/2024,CA,232.07,4.0,sofia79@example.com
+wei chen,17-Feb-2024,NEW YORK,$148.70,4.0,wei80@example.com
+NOAH NOVAK,11-Oct-2024,NY,155.9,4.0,noah81@example.com
+ivan garcia,11-Feb-2024,New York,$146.29,4.0,ivan82@example.com
+MARIA KIM,2024-02-11,Texas,233.12,1.0,maria83@example.com
+  Grace Müller  ,22-Feb-2024,New York,$150.97,4.0,grace84@example.com
+GRACE GARCIA,2024-09-22,texas,$279.41,2.0,grace85@example.com
+LIAM GARCIA,16-May-2024,CALIFORNIA,,2.0,liam86@example.com
+Grace Silva,10/20/2024,new york,$155.86,2.0,grace87@example.com
+noah chen,02/16/2024,Calif.,160.62,1.0,noah88@example.com
+NOAH GARCIA,02-05-24,,81.52,1.0,noah89@example.com
+Noah Silva,31-Jan-2024,Illinois,$186.51,2.0,noah90@example.com
+Sofia Chen,2024-01-31,california,289.31,3.0,sofia91@example.com
+  Sofia Khan  ,05-Sep-2024,TX,204.22,3.0,sofia92@example.com
+CARLOS NOVAK,08/15/2024,NY,$195.70,2.0,carlos93@example.com
+GRACE ROSSI,2024-06-04,texas,$245.70,2.0,grace94@example.com
+EMMA KHAN,04-25-24,Calif.,$116.35,5.0,emma95@example.com
+Maria Novak,13-Jul-2024,N.Y.,$221.72,1.0,maria96@example.com
+emma novak,2024-01-09,ILLINOIS,$167.28,1.0,emma97@example.com
+LIAM NOVAK,02/20/2024,California,65.2,4.0,liam98@example.com
+Emma Chen,04/26/2024,ILLINOIS,110.47,1.0,emma99@example.com
+JOHN DUBOIS,05/06/2024,NEW YORK,,1.0,john100@example.com
+maria smith,2024-06-03,TX,190.32,2.0,maria101@example.com
+  John Garcia  ,09-May-2024,New York,129.5,,john102@example.com
+Wei Chen,05-06-24,TX,87.34,3.0,wei103@example.com
+SOFIA KIM,25-Jan-2024,Calif.,241.27,2.0,sofia104@example.com
+  Aisha Garcia  ,2024-05-15,NEW YORK,$115.60,3.0,aisha105@example.com
+  Grace Smith  ,06-Oct-2024,illinois,161.62,3.0,grace106@example.com
+John Garcia,06-15-24,new york,$161.41,2.0,john107@example.com
+  Olivia Silva  ,05-Jul-2024,N.Y.,201.7,5.0,olivia108@example.com
+Liam Dubois,04/12/2024,NEW YORK,$235.87,1.0,liam109@example.com
+  Aisha Rossi  ,09-06-24,CALIFORNIA,$64.57,3.0,
+John Garcia,2024-09-25,texas,177.86,1.0,john111@example.com
+SOFIA MÜLLER,2024-07-21,illinois,$114.58,3.0,sofia112@example.com
+NOAH DUBOIS,2024-04-29,NEW YORK,$178.33,1.0,noah113@example.com
+OLIVIA MÜLLER,05-31-24,CA,$234.59,4.0,olivia114@example.com
+  John Novak  ,10-May-2024,IL,212.32,1.0,john115@example.com
+Ivan Khan,2024-09-06,CALIFORNIA,150.71,2.0,
+Maria Rossi,02-Sep-2024,IL,$130.71,4.0,maria117@example.com
+  Grace Khan  ,2024-03-14,TX,90.94,2.0,grace118@example.com
+olivia silva,07-16-24,new york,$136.42,4.0,olivia119@example.com
+liam dubois,2024-04-13,NEW YORK,$92.55,1.0,liam120@example.com
+John Khan,03/04/2024,N.Y.,$418.87,3.0,john121@example.com
+  Grace Smith  ,2024-10-03,TEXAS,60.58,5.0,grace122@example.com
+Aisha Novak,07-07-24,California,$69.71,1.0,aisha123@example.com
+  Maria Kim  ,19-Mar-2024,California,60.22,4.0,maria124@example.com
+Carlos Khan,2024-02-03,New York,124.12,3.0,carlos125@example.com
+Ivan Müller,24-Aug-2024,TX,$270.85,3.0,ivan126@example.com
+maria chen,09/16/2024,,$88.15,4.0,maria127@example.com
+,15-May-2024,,$170.37,2.0,carlos128@example.com
+  Olivia Smith  ,05/31/2024,CALIFORNIA,$174.35,,olivia129@example.com
+CARLOS KIM,01/14/2024,ILLINOIS,$137.79,1.0,carlos130@example.com
+maria garcia,2024-01-29,ILLINOIS,3450.45,1.0,
+EMMA KHAN,22-May-2024,texas,$358.34,2.0,emma132@example.com
+grace silva,01-May-2024,New York,119.7,1.0,grace133@example.com
+SOFIA KIM,05-Apr-2024,IL,$320.44,4.0,sofia134@example.com
+Carlos Müller,01-18-24,New York,239.59,1.0,carlos135@example.com
+grace chen,02/23/2024,ILLINOIS,$151.14,4.0,grace136@example.com
+NOAH SMITH,06/17/2024,Texas,$115.77,1.0,noah137@example.com
+Sofia Khan,15-Feb-2024,Calif.,$118.36,3.0,sofia138@example.com
+Sofia Müller,28-Apr-2024,N.Y.,$222.44,5.0,sofia139@example.com
+AISHA KIM,2024-10-09,N.Y.,$148.23,,aisha140@example.com
+Noah Garcia,04/27/2024,CA,204.23,2.0,noah141@example.com
+  Carlos Chen  ,05-27-24,Illinois,138.88,3.0,
+noah silva,09/23/2024,Illinois,$304.68,4.0,noah143@example.com
+JOHN MÜLLER,19-Jan-2024,IL,$215.85,1.0,john144@example.com
+NOAH GARCIA,05-Feb-2024,new york,$176.44,3.0,noah145@example.com
+Olivia Novak,2024-01-09,CALIFORNIA,$184.94,3.0,olivia146@example.com
+carlos rossi,01/30/2024,Texas,$59.33,4.0,carlos147@example.com
+Grace Novak,07-Apr-2024,TEXAS,$287.24,1.0,grace148@example.com
+wei khan,06/20/2024,IL,$104.60,4.0,wei149@example.com
+Liam Dubois,2024-10-08,Illinois,129.4,1.0,liam150@example.com
+GRACE ROSSI,05-04-24,california,122.91,5.0,grace151@example.com
+ivan müller,2024-01-21,illinois,$93.18,1.0,ivan152@example.com
+IVAN CHEN,09/23/2024,TX,$131.59,4.0,ivan153@example.com
+OLIVIA CHEN,10/25/2024,Calif.,$81.22,1.0,olivia154@example.com
+noah rossi,15-Jul-2024,TX,178.77,4.0,noah155@example.com
+Wei Kim,2024-02-05,New York,27.21,4.0,wei156@example.com
+  Grace Garcia  ,05/27/2024,N.Y.,$106.98,3.0,grace157@example.com
+Wei Chen,05-06-24,NY,176.72,1.0,wei158@example.com
+emma garcia,2024-08-27,NEW YORK,252.43,1.0,emma159@example.com
+Carlos Rossi,05-08-24,Texas,$103.66,5.0,carlos160@example.com
+NOAH CHEN,2024-01-07,CALIFORNIA,$242.58,2.0,noah161@example.com
+noah smith,07-28-24,CA,$158.01,3.0,noah162@example.com
+John Müller,2024-05-07,CALIFORNIA,$137.55,3.0,john163@example.com
+olivia kim,01/04/2024,NY,322.09,2.0,olivia164@example.com
+olivia rossi,07-20-24,Illinois,,3.0,olivia165@example.com
+Wei Khan,06/21/2024,ILLINOIS,71.48,4.0,wei166@example.com
+JOHN ROSSI,2024-08-11,CALIFORNIA,$95.13,2.0,john167@example.com
+,2024-03-05,TEXAS,$197.60,3.0,aisha168@example.com
+ivan garcia,2024-07-27,Illinois,62.56,4.0,ivan169@example.com
+  John Chen  ,07/09/2024,texas,$94.72,1.0,
+John Khan,03/30/2024,texas,$164.96,2.0,john171@example.com
+liam garcia,02-09-24,Calif.,117.33,3.0,liam172@example.com
+carlos kim,22-Aug-2024,Illinois,226.94,2.0,carlos173@example.com
+MARIA CHEN,01/11/2024,Calif.,226.0,1.0,maria174@example.com
+JOHN KIM,05/17/2024,Texas,103.62,2.0,john175@example.com
+Emma Novak,30-Jun-2024,Illinois,$273.93,3.0,emma176@example.com
+  Carlos Müller  ,10-11-24,texas,$272.26,1.0,carlos177@example.com
+olivia novak,05-17-24,Illinois,83.23,2.0,olivia178@example.com
+noah kim,26-May-2024,NEW YORK,$250.24,3.0,noah179@example.com
+Emma Silva,2024-02-01,CALIFORNIA,89.54,3.0,emma180@example.com
+  Emma Garcia  ,13-Feb-2024,ILLINOIS,$211.46,1.0,emma181@example.com
+Maria Müller,10-08-24,Texas,102.34,,maria182@example.com
+AISHA GARCIA,10-10-24,N.Y.,115.27,1.0,aisha183@example.com
+  Olivia Dubois  ,02/08/2024,New York,298.46,1.0,olivia184@example.com
+Liam Müller,02-25-24,california,140.4,3.0,liam185@example.com
+Ivan Müller,05-03-24,NY,106.77,4.0,ivan186@example.com
+SOFIA ROSSI,31-Jan-2024,TEXAS,$264.10,2.0,sofia187@example.com
+emma kim,05-Oct-2024,TEXAS,$176.41,5.0,emma188@example.com
+sofia müller,07-27-24,NY,57.55,4.0,sofia189@example.com
+JOHN SMITH,06-18-24,illinois,$167.26,2.0,john190@example.com
+  Maria Silva  ,2024-08-29,New York,$117.53,3.0,maria191@example.com
+  Wei Smith  ,07-28-24,california,$257.56,2.0,wei192@example.com
+liam dubois,09/27/2024,TX,$347.95,1.0,liam193@example.com
+emma silva,04-26-24,california,59.74,1.0,emma194@example.com
+Carlos Chen,09-07-24,CA,$185.22,1.0,carlos195@example.com
+EMMA KHAN,17-Jan-2024,NY,141.1,2.0,emma196@example.com
+CARLOS DUBOIS,17-Mar-2024,CALIFORNIA,119.83,3.0,
+emma smith,07-24-24,Illinois,183.49,2.0,emma198@example.com
+  Wei Dubois  ,2024-07-15,California,,5.0,wei199@example.com
+,02-16-24,new york,481.07,2.0,emma200@example.com
+,03/28/2024,TX,241.9,1.0,noah201@example.com
+EMMA SILVA,06-Apr-2024,New York,$298.88,1.0,emma202@example.com
+  Sofia Rossi  ,09/24/2024,NEW YORK,$77.04,3.0,sofia203@example.com
+IVAN KIM,2024-03-12,TEXAS,$80.19,4.0,ivan204@example.com
+Emma Garcia,26-Jan-2024,N.Y.,199.47,1.0,emma205@example.com
+liam müller,2024-03-22,N.Y.,235.06,3.0,liam206@example.com
+grace müller,2024-04-14,CALIFORNIA,170.58,3.0,grace207@example.com
+Wei Rossi,03-31-24,IL,$157.15,1.0,wei208@example.com
+NOAH NOVAK,03-30-24,new york,233.77,,noah209@example.com
+aisha dubois,02/24/2024,California,$61.61,1.0,aisha210@example.com
+Grace Garcia,2024-03-20,IL,73.75,2.0,grace211@example.com
+AISHA ROSSI,2024-01-24,Calif.,$165.46,3.0,aisha212@example.com
+John Silva,2024-09-16,new york,236.94,1.0,john213@example.com
+EMMA CHEN,20-Jun-2024,NY,$198.73,5.0,emma214@example.com
+John Rossi,06-03-24,CALIFORNIA,295.6,3.0,john215@example.com
+Noah Chen,03-Feb-2024,california,302.57,1.0,noah216@example.com
+CARLOS NOVAK,2024-10-12,New York,$216.37,2.0,carlos217@example.com
+Aisha Chen,2024-02-19,TEXAS,$145.72,1.0,aisha218@example.com
+,05/22/2024,New York,$136.11,,wei219@example.com
+NOAH GARCIA,01/10/2024,illinois,163.1,1.0,noah220@example.com
+aisha dubois,02-14-24,ILLINOIS,$361.46,,aisha221@example.com
+MARIA SMITH,17-Aug-2024,Illinois,340.98,3.0,maria222@example.com
+john smith,09-18-24,illinois,181.65,3.0,john223@example.com
+,02-14-24,CA,198.1,2.0,aisha224@example.com
+  Ivan Chen  ,02-18-24,N.Y.,$196.00,1.0,
+MARIA KIM,05-07-24,california,,2.0,maria226@example.com
+olivia smith,08-01-24,Illinois,266.62,1.0,olivia227@example.com
+emma dubois,13-Jun-2024,TX,151.11,4.0,emma228@example.com
+AISHA KHAN,06/13/2024,CA,$183.95,,aisha229@example.com
+olivia khan,09-Feb-2024,TX,55.23,1.0,olivia230@example.com
+OLIVIA MÜLLER,07-Jan-2024,NEW YORK,$208.58,4.0,olivia231@example.com
+CARLOS KIM,01/13/2024,Texas,346.72,,carlos232@example.com
+Aisha Rossi,26-Feb-2024,N.Y.,$177.62,4.0,aisha233@example.com
+NOAH ROSSI,05/28/2024,CALIFORNIA,$56.19,4.0,noah234@example.com
+,03-24-24,california,$208.18,1.0,carlos235@example.com
+SOFIA KIM,2024-10-24,,$123.18,5.0,sofia236@example.com
+Grace Chen,2024-04-26,Texas,$96.43,4.0,grace237@example.com
+LIAM SMITH,02/22/2024,ILLINOIS,315.88,4.0,liam238@example.com
+emma müller,30-Sep-2024,California,$380.18,,emma239@example.com
+Wei Rossi,02/07/2024,New York,$54.84,2.0,wei240@example.com
+IVAN CHEN,2024-07-30,California,171.11,2.0,ivan241@example.com
+grace smith,04/28/2024,New York,$494.22,4.0,grace242@example.com
+  Olivia Silva  ,02-Oct-2024,Illinois,149.73,4.0,olivia243@example.com
+Liam Kim,2024-10-02,N.Y.,100.27,2.0,liam244@example.com
+CARLOS SILVA,04-02-24,NEW YORK,$91.69,3.0,carlos245@example.com
+Olivia Smith,07-14-24,TX,180.16,3.0,olivia246@example.com
+wei kim,09/10/2024,NY,325.83,2.0,wei247@example.com
+  Grace Silva  ,05-20-24,Texas,$48.89,2.0,grace248@example.com
+liam müller,31-Aug-2024,CALIFORNIA,217.27,3.0,liam249@example.com
+Ivan Garcia,02-27-24,NY,221.21,1.0,ivan250@example.com
+SOFIA DUBOIS,09/14/2024,texas,$113.27,4.0,sofia251@example.com
+Aisha Garcia,2024-09-02,NY,$214.66,1.0,aisha252@example.com
+Emma Novak,06-04-24,NY,$163.74,1.0,emma253@example.com
+  Wei Rossi  ,2024-08-26,N.Y.,$75.98,1.0,
+Ivan Khan,10-Oct-2024,Calif.,235.47,1.0,ivan255@example.com
+,15-Sep-2024,Illinois,335.05,2.0,noah256@example.com
+  Liam Khan  ,2024-03-27,TEXAS,$266.30,5.0,liam257@example.com
+NOAH DUBOIS,10/03/2024,N.Y.,160.78,1.0,noah258@example.com
+noah chen,07-02-24,NEW YORK,$193.65,2.0,noah259@example.com
+IVAN KHAN,07-08-24,TEXAS,83.8,2.0,ivan260@example.com
+Ivan Novak,19-May-2024,NY,$170.66,1.0,ivan261@example.com
+John Kim,06-16-24,TEXAS,,1.0,john262@example.com
+CARLOS GARCIA,2024-07-24,CALIFORNIA,344.48,3.0,carlos263@example.com
+noah khan,2024-03-15,CALIFORNIA,276.8,1.0,noah264@example.com
+Grace Rossi,2024-03-21,Calif.,153.96,4.0,
+EMMA CHEN,01/29/2024,CA,79.44,2.0,
+olivia silva,08-11-24,Calif.,354.27,2.0,olivia267@example.com
+liam dubois,01/18/2024,new york,$53.80,1.0,liam268@example.com
+grace khan,2024-02-12,New York,238.54,1.0,
+Aisha Rossi,08/07/2024,CALIFORNIA,30.63,2.0,aisha270@example.com
+Emma Garcia,03/14/2024,texas,$159.31,4.0,emma271@example.com
+Liam Müller,2024-04-05,Calif.,$239.15,1.0,liam272@example.com
+Carlos Khan,02-19-24,ILLINOIS,$152.13,,carlos273@example.com
+  John Rossi  ,28-Aug-2024,TX,"$2,420.40",2.0,john274@example.com
+IVAN SMITH,2024-08-21,Calif.,$196.54,,ivan275@example.com
+WEI NOVAK,2024-05-14,CALIFORNIA,174.26,5.0,wei276@example.com
+liam novak,06-11-24,N.Y.,$234.89,2.0,liam277@example.com
+  Grace Rossi  ,01-27-24,Illinois,131.7,3.0,grace278@example.com
+emma müller,26-Aug-2024,illinois,$224.33,2.0,emma279@example.com
+IVAN SILVA,2024-09-07,Texas,$182.39,3.0,ivan280@example.com
+Carlos Khan,09/20/2024,Texas,384.78,3.0,carlos281@example.com
+LIAM NOVAK,02-Apr-2024,IL,61.93,3.0,liam282@example.com
+OLIVIA GARCIA,07/01/2024,,$308.11,1.0,olivia283@example.com
+JOHN GARCIA,03-18-24,illinois,$301.25,1.0,john284@example.com
+Sofia Chen,02/02/2024,illinois,,3.0,sofia285@example.com
+SOFIA GARCIA,04-14-24,,"$4,300.80",1.0,sofia286@example.com
+maria chen,17-Oct-2024,New York,$221.40,4.0,maria287@example.com
+Noah Rossi,01-04-24,new york,$267.38,4.0,noah288@example.com
+Ivan Garcia,03/07/2024,CALIFORNIA,68.18,,ivan289@example.com
+AISHA SMITH,10/13/2024,NEW YORK,$123.96,1.0,aisha290@example.com
+liam silva,06-19-24,new york,$194.11,2.0,liam291@example.com
+EMMA GARCIA,08/12/2024,CA,2244.15,4.0,emma292@example.com
+Liam Garcia,24-Apr-2024,N.Y.,209.62,1.0,liam293@example.com
+  Ivan Garcia  ,01-Aug-2024,Texas,$94.62,2.0,ivan294@example.com
+john müller,07/31/2024,california,$139.83,1.0,john295@example.com
+john dubois,04-27-24,ILLINOIS,238.91,4.0,john296@example.com
+AISHA ROSSI,08/11/2024,Calif.,$545.84,1.0,aisha297@example.com
+WEI SMITH,2024-09-30,TX,214.47,1.0,wei298@example.com
+Noah Müller,07-Mar-2024,New York,$236.88,2.0,noah299@example.com
+EMMA CHEN,2024-07-12,illinois,126.75,2.0,emma300@example.com
+Sofia Novak,09/24/2024,California,129.88,1.0,sofia301@example.com
+  John Silva  ,2024-01-28,CALIFORNIA,188.77,2.0,john302@example.com
+ivan müller,2024-08-13,CA,190.0,5.0,ivan303@example.com
+sofia dubois,2024-03-20,New York,$148.64,1.0,sofia304@example.com
+John Kim,02-May-2024,Calif.,$189.17,1.0,john305@example.com
+JOHN GARCIA,01-28-24,CALIFORNIA,58.69,4.0,john306@example.com
+,03/13/2024,New York,$43.17,,emma307@example.com
+LIAM KIM,04/17/2024,CA,$105.14,2.0,liam308@example.com
+Noah Garcia,06-08-24,Calif.,$123.58,1.0,noah309@example.com
+Liam Dubois,19-Oct-2024,California,320.08,1.0,liam310@example.com
+Olivia Novak,02-13-24,California,$229.71,1.0,olivia311@example.com
+Sofia Chen,01/15/2024,Texas,$54.95,2.0,sofia312@example.com
+  Grace Garcia  ,02/11/2024,texas,187.04,3.0,grace313@example.com
+GRACE KIM,23-Sep-2024,Illinois,$313.57,3.0,grace314@example.com
+wei rossi,2024-04-10,TX,47.28,1.0,wei315@example.com
+Olivia Smith,24-Apr-2024,NEW YORK,$137.30,1.0,olivia316@example.com
+,2024-02-15,,$92.59,1.0,aisha317@example.com
+OLIVIA CHEN,15-Feb-2024,IL,$21.89,1.0,olivia318@example.com
+IVAN MÜLLER,30-May-2024,Calif.,162.08,4.0,ivan319@example.com
+  Noah Novak  ,2024-10-23,california,259.34,2.0,noah320@example.com
+ivan smith,2024-10-04,IL,154.57,3.0,ivan321@example.com
+IVAN SMITH,04-10-24,N.Y.,,2.0,ivan322@example.com
+Carlos Garcia,02/01/2024,NEW YORK,203.64,1.0,
+noah dubois,05-12-24,NY,141.04,5.0,noah324@example.com
+John Rossi,07/22/2024,,$115.86,3.0,john325@example.com
+wei silva,13-Jul-2024,,139.53,,wei326@example.com
+NOAH GARCIA,26-Jun-2024,New York,,,noah327@example.com
+Emma Müller,2024-09-02,Illinois,$56.20,2.0,emma328@example.com
+AISHA GARCIA,10-10-24,Illinois,86.51,3.0,aisha329@example.com
+Sofia Silva,02/19/2024,illinois,$99.17,2.0,sofia330@example.com
+GRACE DUBOIS,07-25-24,TX,$73.70,2.0,grace331@example.com
+john chen,01-Jun-2024,California,,4.0,john332@example.com
+Olivia Novak,15-Mar-2024,california,59.37,2.0,olivia333@example.com
+NOAH NOVAK,10-17-24,N.Y.,$172.32,4.0,noah334@example.com
+emma khan,13-Sep-2024,NY,,1.0,emma335@example.com
+emma smith,2024-10-03,new york,$177.58,3.0,
+  Liam Novak  ,2024-10-18,NEW YORK,$126.40,1.0,liam337@example.com
+olivia dubois,2024-08-01,Texas,265.11,3.0,olivia338@example.com
+sofia silva,02-14-24,N.Y.,2553.8999999999996,1.0,sofia339@example.com
+maria chen,01/09/2024,,69.76,2.0,maria340@example.com
+John Kim,04-May-2024,NY,$95.43,1.0,john341@example.com
+  Carlos Kim  ,2024-02-13,NY,$38.27,2.0,carlos342@example.com
+Aisha Novak,2024-05-26,New York,133.71,2.0,aisha343@example.com
+Carlos Dubois,05-11-24,California,76.51,5.0,carlos344@example.com
+aisha novak,21-Apr-2024,New York,,4.0,aisha345@example.com
+MARIA SILVA,03/26/2024,NY,$418.90,,maria346@example.com
+LIAM SILVA,09/20/2024,NY,$283.98,2.0,liam347@example.com
+JOHN MÜLLER,2024-09-23,,$179.26,4.0,john348@example.com
+maria chen,02/20/2024,California,$184.98,3.0,maria349@example.com
+OLIVIA ROSSI,2024-05-09,California,147.55,3.0,olivia350@example.com
+liam silva,2024-08-27,illinois,66.0,4.0,
+EMMA ROSSI,2024-05-08,TEXAS,309.28,3.0,emma352@example.com
+GRACE KHAN,2024-09-09,Calif.,159.58,1.0,grace353@example.com
+EMMA SILVA,2024-06-26,illinois,$230.74,1.0,emma354@example.com
+wei novak,2024-01-13,New York,89.21,1.0,wei355@example.com
+ivan chen,08/04/2024,CA,$81.03,3.0,ivan356@example.com
+ivan novak,07-Jul-2024,NEW YORK,94.22,,ivan357@example.com
+EMMA DUBOIS,2024-07-28,NEW YORK,42.07,2.0,emma358@example.com
+GRACE KIM,2024-04-02,california,57.74,2.0,grace359@example.com
+john dubois,27-Jul-2024,texas,$225.54,2.0,john360@example.com
+ivan müller,2024-03-18,TX,241.9,1.0,ivan361@example.com
+Grace Novak,11-May-2024,New York,$278.66,4.0,grace362@example.com
+JOHN CHEN,10-21-24,CALIFORNIA,92.67,2.0,john363@example.com
+OLIVIA SMITH,2024-10-05,Illinois,$134.48,3.0,olivia364@example.com
+aisha müller,24-Oct-2024,illinois,$191.46,1.0,aisha365@example.com
+,08/09/2024,NEW YORK,$278.72,2.0,grace366@example.com
+IVAN SMITH,10-Jul-2024,IL,151.74,1.0,ivan367@example.com
+NOAH SILVA,05/30/2024,texas,$143.02,4.0,noah368@example.com
+  Wei Garcia  ,2024-08-17,TX,185.73,2.0,wei369@example.com
+,04-22-24,illinois,$109.38,1.0,aisha370@example.com
+Wei Garcia,04-Jul-2024,NY,$260.01,3.0,wei371@example.com
+,09/12/2024,Calif.,235.78,2.0,carlos372@example.com
+emma müller,11-Feb-2024,NY,214.81,4.0,emma373@example.com
+OLIVIA SMITH,27-Sep-2024,texas,$319.27,1.0,olivia374@example.com
+Liam Rossi,2024-01-11,NEW YORK,,4.0,liam375@example.com
+olivia novak,17-Jun-2024,New York,$221.60,,
+Liam Kim,01-Jan-2024,Texas,$216.96,3.0,liam377@example.com
+Wei Novak,03/03/2024,Illinois,$113.11,3.0,wei378@example.com
+SOFIA KIM,02-May-2024,california,111.5,3.0,sofia379@example.com
+john müller,09/24/2024,ILLINOIS,289.61,2.0,john380@example.com
+  Noah Müller  ,05/22/2024,NEW YORK,$203.01,4.0,noah381@example.com
+maria silva,03/11/2024,TX,$178.30,2.0,maria382@example.com
+Aisha Smith,2024-05-19,california,274.01,3.0,aisha383@example.com
+carlos dubois,21-Sep-2024,California,$509.26,2.0,carlos384@example.com
+  Aisha Kim  ,2024-07-28,california,56.67,2.0,aisha385@example.com
+AISHA ROSSI,2024-09-16,CALIFORNIA,$82.84,5.0,aisha386@example.com
+GRACE GARCIA,10-15-24,California,$163.47,1.0,grace387@example.com
+Grace Dubois,09/02/2024,IL,170.13,1.0,grace388@example.com
+carlos kim,2024-03-03,CALIFORNIA,$51.57,3.0,carlos389@example.com
+Grace Müller,01-Mar-2024,New York,143.11,5.0,grace390@example.com
+Sofia Kim,04-01-24,NEW YORK,306.38,2.0,
+noah khan,06-Jul-2024,texas,$25.32,4.0,noah392@example.com
+Emma Silva,2024-03-15,NEW YORK,37.22,2.0,emma393@example.com
+emma khan,2024-07-20,Texas,$52.00,4.0,emma394@example.com
+GRACE ROSSI,01-Aug-2024,California,136.86,2.0,grace395@example.com
+sofia kim,08-20-24,NY,264.74,1.0,sofia396@example.com
+OLIVIA SILVA,31-Mar-2024,illinois,198.4,4.0,olivia397@example.com
+Emma Garcia,2024-01-27,NY,$257.46,3.0,
+john kim,2024-02-12,California,$128.66,4.0,john399@example.com
+LIAM MÜLLER,09/07/2024,Illinois,$210.44,4.0,liam400@example.com
+  Maria Smith  ,02-03-24,ILLINOIS,$97.83,1.0,maria401@example.com
+  Olivia Khan  ,2024-10-11,Calif.,158.07,1.0,olivia402@example.com
+AISHA MÜLLER,09-19-24,california,111.52,1.0,aisha403@example.com
+  Ivan Rossi  ,10-15-24,NY,175.91,2.0,ivan404@example.com
+Olivia Silva,03-Feb-2024,TX,154.66,2.0,olivia405@example.com
+,15-Oct-2024,NY,112.52,3.0,ivan406@example.com
+olivia smith,18-Jun-2024,,157.69,2.0,olivia407@example.com
+maria silva,01-11-24,Illinois,94.01,3.0,maria408@example.com
+MARIA GARCIA,2024-07-08,CA,122.79,1.0,maria409@example.com
+  Olivia Müller  ,09/11/2024,IL,265.19,4.0,olivia410@example.com
+  Sofia Rossi  ,2024-04-03,NY,$322.35,3.0,sofia411@example.com
+,09/21/2024,Illinois,148.26,5.0,emma412@example.com
+Liam Dubois,02-Jan-2024,CALIFORNIA,131.9,,liam413@example.com
+ivan müller,05-13-24,new york,$238.60,3.0,ivan414@example.com
+MARIA SMITH,10/21/2024,new york,99.51,1.0,maria415@example.com
+noah rossi,06/11/2024,ILLINOIS,87.89,2.0,noah416@example.com
+  Grace Dubois  ,15-Mar-2024,New York,$284.43,1.0,grace417@example.com
+AISHA CHEN,09-Mar-2024,ILLINOIS,$120.25,3.0,aisha418@example.com
+SOFIA MÜLLER,22-Oct-2024,NEW YORK,3634.35,1.0,sofia419@example.com
+carlos müller,01-11-24,California,138.06,2.0,
+  Olivia Garcia  ,01-27-24,TX,$267.79,1.0,olivia421@example.com
+IVAN SMITH,04-27-24,Illinois,$188.91,1.0,ivan422@example.com
+CARLOS SILVA,03/06/2024,california,$90.57,2.0,carlos423@example.com
+liam chen,04-07-24,CALIFORNIA,$107.74,,liam424@example.com
+  Sofia Kim  ,04/23/2024,CALIFORNIA,$187.41,,sofia425@example.com
+OLIVIA KHAN,19-Jun-2024,NEW YORK,66.15,3.0,olivia426@example.com
+,2024-04-03,IL,140.39,5.0,john427@example.com
+WEI CHEN,28-Sep-2024,New York,181.01,1.0,wei428@example.com
+  Olivia Silva  ,04/05/2024,IL,$135.29,2.0,olivia429@example.com
+Liam Garcia,07-Jun-2024,CA,$239.65,,liam430@example.com
+  Olivia Chen  ,10-12-24,Calif.,$165.35,1.0,olivia431@example.com
+Aisha Dubois,2024-07-29,California,289.49,2.0,aisha432@example.com
+carlos khan,2024-09-30,illinois,$179.86,4.0,carlos433@example.com
+MARIA SILVA,29-Mar-2024,N.Y.,$47.55,4.0,maria434@example.com
+OLIVIA SMITH,06/29/2024,NY,189.25,3.0,olivia435@example.com
+maria dubois,03-06-24,texas,252.65,2.0,maria436@example.com
+  John Chen  ,13-Oct-2024,illinois,75.56,4.0,john437@example.com
+LIAM CHEN,2024-09-07,new york,230.57,4.0,liam438@example.com
+grace khan,2024-09-17,CALIFORNIA,$194.27,3.0,grace439@example.com
+Grace Silva,07-23-24,NEW YORK,$373.27,2.0,grace440@example.com
+WEI GARCIA,2024-04-30,Texas,$211.53,4.0,wei441@example.com
+Wei Silva,2024-07-05,NY,179.16,3.0,wei442@example.com
+EMMA GARCIA,07/19/2024,illinois,148.87,3.0,emma443@example.com
+Noah Chen,2024-09-07,CALIFORNIA,140.02,1.0,noah444@example.com
+EMMA CHEN,22-Aug-2024,California,96.62,1.0,emma445@example.com
+Carlos Dubois,2024-10-20,NY,142.86,,carlos446@example.com
+aisha smith,2024-07-22,New York,117.05,3.0,aisha447@example.com
+  Wei Silva  ,07/05/2024,illinois,76.87,5.0,wei448@example.com
+Ivan Müller,05-Apr-2024,NEW YORK,175.17,1.0,ivan449@example.com
+emma chen,03/05/2024,Calif.,$162.38,1.0,emma450@example.com
+emma kim,10-21-24,NY,$75.98,4.0,emma451@example.com
+  Maria Garcia  ,2024-10-14,CA,387.08,1.0,maria452@example.com
+Aisha Dubois,2024-05-15,,$240.07,1.0,aisha453@example.com
+,10-Oct-2024,IL,$215.62,3.0,liam454@example.com
+ivan novak,2024-03-17,TX,236.41,2.0,ivan455@example.com
+AISHA GARCIA,2024-01-30,Calif.,$160.10,2.0,aisha456@example.com
+Emma Garcia,24-Apr-2024,TX,60.51,1.0,emma457@example.com
+Aisha Khan,14-Sep-2024,IL,,2.0,aisha458@example.com
+Noah Kim,12-Sep-2024,california,246.87,1.0,noah459@example.com
+sofia kim,05-12-24,CA,118.65,4.0,sofia460@example.com
+Olivia Silva,02-Jun-2024,CALIFORNIA,$147.17,5.0,olivia461@example.com
+,2024-02-12,california,$167.95,4.0,sofia462@example.com
+sofia khan,07/14/2024,texas,143.78,4.0,sofia463@example.com
+LIAM ROSSI,2024-02-07,California,172.23,4.0,liam464@example.com
+Aisha Smith,03-17-24,IL,,1.0,aisha465@example.com
+Wei Chen,05/02/2024,NEW YORK,214.82,1.0,wei466@example.com
+liam dubois,04/05/2024,NEW YORK,152.19,2.0,liam467@example.com
+  Grace Müller  ,01/22/2024,NEW YORK,$224.39,,
+GRACE CHEN,06-Jan-2024,Illinois,183.14,,grace469@example.com
+JOHN GARCIA,2024-03-05,,$95.92,1.0,john470@example.com
+IVAN MÜLLER,01-Aug-2024,Illinois,369.04,3.0,ivan471@example.com
+Grace Müller,20-Jul-2024,texas,$163.68,1.0,grace472@example.com
+MARIA DUBOIS,23-Jan-2024,Texas,$466.68,4.0,maria473@example.com
+  Noah Khan  ,2024-07-14,IL,,5.0,noah474@example.com
+Liam Khan,09/04/2024,CALIFORNIA,429.6,2.0,liam475@example.com
+Olivia Khan,09-14-24,TX,105.99,3.0,olivia476@example.com
+Ivan Chen,16-Apr-2024,NEW YORK,"$2,602.35",2.0,ivan477@example.com
+wei müller,24-Apr-2024,New York,212.26,3.0,wei478@example.com
+Maria Chen,04-Jun-2024,N.Y.,197.81,4.0,
+carlos garcia,10-19-24,New York,$106.04,5.0,carlos480@example.com
+Sofia Smith,04-29-24,IL,71.51,4.0,sofia481@example.com
+  Emma Khan  ,04/17/2024,new york,$236.46,3.0,emma482@example.com
+  Wei Garcia  ,12-Oct-2024,,148.82,3.0,wei483@example.com
+NOAH KHAN,2024-04-27,TX,,3.0,noah484@example.com
+  Olivia Silva  ,07-Oct-2024,IL,73.01,4.0,olivia485@example.com
+Carlos Smith,10/01/2024,TX,148.82,3.0,
+Wei Rossi,2024-01-31,illinois,$139.46,2.0,wei487@example.com
+olivia müller,2024-04-15,,202.62,2.0,olivia488@example.com
+grace novak,22-Apr-2024,California,302.04,1.0,grace489@example.com
+grace rossi,26-Jun-2024,IL,,,grace490@example.com
+  Maria Müller  ,08/02/2024,illinois,212.7,3.0,maria491@example.com
+Sofia Silva,29-Jan-2024,illinois,$96.57,2.0,sofia492@example.com
+grace novak,24-Feb-2024,Calif.,154.11,1.0,grace493@example.com
+Noah Kim,07-Apr-2024,Calif.,287.62,3.0,noah494@example.com
+GRACE GARCIA,2024-07-12,TEXAS,124.36,3.0,grace495@example.com
+LIAM NOVAK,14-Aug-2024,california,390.41,2.0,liam496@example.com
+maria silva,28-Sep-2024,illinois,122.49,1.0,maria497@example.com
+  Olivia Dubois  ,03/31/2024,CA,230.57,1.0,olivia498@example.com
+IVAN SILVA,19-Sep-2024,TX,362.87,4.0,ivan499@example.com
+  Aisha Chen  ,14-Jan-2024,texas,91.08,3.0,aisha500@example.com
+Aisha Smith,2024-01-03,New York,$99.39,1.0,aisha501@example.com
+noah khan,28-Sep-2024,CALIFORNIA,87.94,2.0,noah502@example.com
+sofia novak,07/13/2024,Illinois,209.03,2.0,sofia503@example.com
+Liam Garcia,14-Jul-2024,ILLINOIS,288.32,1.0,liam504@example.com
+GRACE CHEN,04/30/2024,ILLINOIS,$355.10,4.0,
+carlos novak,06/13/2024,NEW YORK,$244.88,,carlos506@example.com
+olivia rossi,06-Jan-2024,ILLINOIS,$49.29,3.0,olivia507@example.com
+,2024-02-21,California,$171.01,1.0,grace508@example.com
+wei smith,20-May-2024,NY,156.7,,wei509@example.com
+MARIA KHAN,2024-08-07,IL,$85.53,4.0,
+Olivia Silva,2024-06-04,,226.9,2.0,olivia511@example.com
+john khan,08/25/2024,California,59.07,2.0,john512@example.com
+  Olivia Dubois  ,10-05-24,Calif.,148.89,3.0,olivia513@example.com
+John Garcia,02-03-24,new york,$107.01,4.0,john514@example.com
+  Olivia Rossi  ,2024-01-16,California,$85.29,4.0,olivia515@example.com
+  Liam Smith  ,2024-09-21,Illinois,251.13,4.0,liam516@example.com
+  Ivan Smith  ,06-04-24,CA,77.81,,ivan517@example.com
+IVAN MÜLLER,08-Mar-2024,CA,181.82,1.0,ivan518@example.com
+maria müller,01-18-24,TX,$196.25,2.0,maria519@example.com
+Carlos Khan,02-19-24,ILLINOIS,$152.13,,carlos273@example.com
+Liam Müller,2024-04-05,Calif.,$239.15,1.0,liam272@example.com
+AISHA GARCIA,10-10-24,Illinois,86.51,3.0,aisha329@example.com
+carlos garcia,10-19-24,New York,$106.04,5.0,carlos480@example.com
+carlos kim,22-Aug-2024,Illinois,226.94,2.0,carlos173@example.com
+IVAN SMITH,13-Jul-2024,texas,126.1,1.0,
+CARLOS KIM,01/13/2024,Texas,346.72,,carlos232@example.com
+carlos rossi,01/30/2024,Texas,$59.33,4.0,carlos147@example.com
+,04-22-24,illinois,$109.38,1.0,aisha370@example.com
+olivia silva,08-11-24,Calif.,354.27,2.0,olivia267@example.com
+liam silva,06-19-24,new york,$194.11,2.0,liam291@example.com
+,09/12/2024,Calif.,235.78,2.0,carlos372@example.com
+,08/09/2024,NEW YORK,$278.72,2.0,grace366@example.com
+CARLOS NOVAK,07/14/2024,NY,239.04,,carlos47@example.com
+wei smith,20-May-2024,NY,156.7,,wei509@example.com
